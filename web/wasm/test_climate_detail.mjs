@@ -37,8 +37,9 @@ for (const shape of SHAPES) {
   m._preview_touch(tile.x + tile.width / 2, tile.y + tile.height / 2, 0); tick(6);
 
   const all = objects();
-  const labels = all.filter((o) => o.type === 'label');
-  // The card's own labels: on large glass the page stays under the card, its tile's labels first in the tree.
+  // The card's own labels. The page stays under the card, and its tile's second line says "Heat · 70° · Now 65°" too
+  // (a thermostat's tile line, app 0.4.108): a label of a tile carries the tile's place in `card`, the card's do not.
+  const labels = all.filter((o) => o.type === 'label' && !(o.card >= 0));
   const status = labels.findLast((o) => /Now/.test(o.text ?? ''));
   if (!status) {  // glass with no room for the line puts the state under the number instead
     assert.ok(labels.some((o) => /Heat/.test(o.text ?? '')), `${shape.key}: the state somewhere (${labels.map((o) => o.text).join(' | ')})`);
