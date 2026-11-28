@@ -1,7 +1,9 @@
 // The talk uplink's task (talk_uplink.h, docs/CALLS.md).
 #include "talk_uplink.h"
 
-#if defined(USE_MICROPHONE) && defined(USE_LIVE_VIEW)
+// The voice goes up through http_get's socket, which is compiled with the pictures (SCREEN_PICTURES): an ESP32-S3 with
+// PSRAM has the live streams (USE_LIVE_VIEW) and a microphone (the ESP32-S3-BOX-3) without them, and no talk then.
+#if defined(USE_MICROPHONE) && defined(USE_LIVE_VIEW) && defined(SCREEN_PICTURES)
 #include <cstring>
 #include <memory>
 #include <atomic>

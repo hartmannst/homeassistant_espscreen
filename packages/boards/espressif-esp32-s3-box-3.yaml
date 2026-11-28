@@ -5,8 +5,9 @@
 # support package (esp-bsp, bsp/esp-box-3). Early BOX-3 units carry a TT21100 touch controller and an ST7789 panel
 # instead; the BSP tells them apart by which chip answers on I2C. This file is for the GT911 units (docs/ESP32S3BOX3.md).
 #
-# The screen only: the BOX-3's microphones (ES7210), speaker (ES8311 and its amplifier), the mute button and the
-# sensors of its dock are not part of this file yet.
+# Its speaker (ES8311 and its amplifier) and its two microphones (ES7210) are the board's audio, on ESPHome's own I2S
+# bus one way at a time (parts/es7210/i2s.yaml). The mute button and the sensors of its dock are not part of this file
+# yet.
 #
 # A board file is the board's hardware, the facts the shared tree takes from it (its glass and its grid), and the
 # features it has; docs/PROFILES.md says how the files of a screen fit together. Two entry files include this one:
@@ -22,6 +23,9 @@ packages:
   # room for a picture (screen_alert::layout, alert_layout.py), and every board with the camera shows one both ways.
   self_test: !include ../features/self-test.yaml
   snapshot: !include ../features/snapshot.yaml
+  # The speaker and the two microphones (hardware/esp32-s3-box-3-audio.yaml): the codecs, the transport, the microphone
+  # settings and the amplifier.
+  audio: !include ../hardware/esp32-s3-box-3-audio.yaml
 
 substitutions:
   # The key of this board file; the firmware reports it so ESP Screens knows what board a screen is.
@@ -72,8 +76,7 @@ spi:
   clk_pin: GPIO7
   mosi_pin: GPIO6
 
-# The GT911 capacitive touch, at 0x5D or 0x14. The BOX-3's audio codecs (ES8311, ES7210) sit on the same bus and are
-# left alone here.
+# The GT911 capacitive touch, at 0x5D or 0x14, and the audio codecs (ES8311 at 0x18, ES7210 at 0x40) on the same bus.
 i2c:
   id: touch_bus
   sda: GPIO8

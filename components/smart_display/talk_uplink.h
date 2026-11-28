@@ -66,7 +66,9 @@ inline float bar_of(float db) {
   return (db - FLOOR_DB) / (CEILING_DB - FLOOR_DB);
 }
 
-#if defined(USE_MICROPHONE) && defined(USE_LIVE_VIEW)
+// The voice goes up through http_get's socket, which is compiled with the pictures (SCREEN_PICTURES): an ESP32-S3 with
+// PSRAM has the live streams (USE_LIVE_VIEW) and a microphone (the ESP32-S3-BOX-3) without them, and no talk then.
+#if defined(USE_MICROPHONE) && defined(USE_LIVE_VIEW) && defined(SCREEN_PICTURES)
 // The board's microphone (packages/features/audio-player.yaml binds it).
 // `gain`: what the voice is multiplied by on its way out, after the board's own processing (an echo canceller wants
 // the microphone low enough not to clip on the board's own speaker, and the voice is made up here).
@@ -118,6 +120,7 @@ inline float bar() { return host_microphone.state == State::LIVE ? host_micropho
 inline uint32_t voice_at() { return host_microphone.voice; }
 #else
 template<class Microphone> inline void bind_microphone(Microphone *, int = GAIN) {}
+inline void bind_echo(std::function<void(bool)>) {}
 inline bool available() { return false; }
 inline bool start(const std::string &) { return false; }
 inline void stop() {}

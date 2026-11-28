@@ -50,6 +50,8 @@ class TheBoards(unittest.TestCase):
         # The M5Stack Tab5 too, on one bus, and its camera clocked from a pin (CAMERA_XCLK_PIN).
         self.assertEqual(SHAPES['tab5']['features'],
                          ['speaker', 'microphone', 'media_player', 'camera_sensor', 'bluetooth'])
+        # The ESP32-S3-BOX-3, an ESP32-S3 with its ES8311 and ES7210 on one bus, and no Bluetooth radio beside it.
+        self.assertEqual(SHAPES['esp32s3box3']['features'], ['speaker', 'microphone', 'media_player'])
 
     def test_bluetooth_follows_the_radio_and_the_memory_not_a_list(self):
         # The feature `bluetooth` (a Bluetooth proxy plugin needs it) follows the hardware, never a list of boards: every

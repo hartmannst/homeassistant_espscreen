@@ -8,9 +8,9 @@ The board file's pins come from ESPHome's own BOX-3 package and Espressif's boar
 on a BOX-3 of their own with no changes to the board file (below). The board stays **experimental** until it has been
 accepted on hardware for a release: one unit has run it so far.
 
-This board file makes the BOX-3 a screen only. Its microphones (ES7210), its speaker (ES8311 and an amplifier), the
-mute button and the sensors of its dock are not used yet. A BOX-3 that runs a voice assistant today stops being one when
-it is flashed with this firmware. Keep that firmware to flash it back.
+The board file also brings the BOX-3's speaker (ES8311 and an amplifier) and its two microphones (ES7210), so plugins
+that need a speaker, a microphone or a media player fit it, such as a voice assistant. The mute button and the sensors
+of its dock are not used yet.
 
 ## Which BOX-3
 
@@ -43,6 +43,13 @@ The remote package is `packages/esp32s3box3.yaml` and the checkout entry `checko
 - No camera pictures yet. The PSRAM would hold them, but lying down an alert card on 320 x 240 glass has no room for a
   picture, and every board with camera pictures shows one both ways up.
 - LVGL draws through a quarter of the screen (`LVGL_BUFFER_SIZE: "25%"`).
+- Audio (`packages/hardware/esp32-s3-box-3-audio.yaml`): the speaker, the microphone and the screen's media player
+  (`ts_speaker`, `ts_microphone`, `ts_media_player`), with Microphone gain and Automatic gain under Extras. The speaker
+  and the microphones share one I2S bus and take turns, as in ESPHome's own BOX-3 package (`AUDIO_TRANSPORT: "i2s"`):
+  while the screen plays a sound, the microphone pauses and listens again after. The amplifier is on only while sound
+  plays. There is no echo cancelling. It needs the ES7210's MIC3 to carry the speaker's output as a reference, and
+  neither ESPHome's package nor Espressif's BSP says that the BOX-3 is wired that way. The audio asks for ESPHome
+  2026.9.0 or newer.
 
 ## Tried on a real unit
 
@@ -67,6 +74,12 @@ while on the real unit the dock opens and closes as it should. That is still ope
 
 - An early BOX-3 with the TT21100 touch controller, which this board file does not drive.
 - Camera pictures, once the alert card has room for one lying down on 320 x 240 glass.
+- The audio on a real unit: a sound and a voice assistant's answer from the speaker, the wake word and speech through the
+  microphones, the microphone's gain, and whether the amplifier clicks at the start or the end of a sound.
+- Whether the ES7210's MIC3 carries a playback reference. If it does, `AUDIO_TRANSPORT: "aec"` in a screen's Override
+  YAML gives echo cancelling, as on the Waveshare P4 boards; its reference gain (`AUDIO_REFERENCE_GAIN`) is theirs and
+  not measured here.
+- The mute button (GPIO1) and the dock's sensors.
 
 ## Hardware references
 
@@ -76,14 +89,17 @@ while on the real unit the dock opens and closes as it should. That is still ope
 | Display control | chip select GPIO5 and data/command GPIO4, from ESPHome's model; reset GPIO48, active high |
 | Touch (GT911, I2C 0x5D or 0x14) | SDA GPIO8, SCL GPIO18, interrupt GPIO3; its reset is the display's |
 | Backlight | GPIO47, PWM |
+| Audio codecs (I2C, the touch panel's bus) | ES8311 at 0x18 (speaker), ES7210 at 0x40 (microphones on MIC1 and MIC2) |
+| Audio (I2S, one bus) | MCLK GPIO2, BCLK GPIO17, LRCLK GPIO45, speaker data GPIO15, microphone data GPIO16 |
+| Speaker amplifier | enable GPIO46, high for on |
 
-The touch panel's I2C bus also carries the audio codecs (ES8311 and ES7210), which this board file leaves alone. GPIO3
-is a strapping pin of the ESP32-S3, wired to the touch panel's interrupt on this board.
+GPIO3, GPIO45 and GPIO46 are strapping pins of the ESP32-S3, wired to the touch panel's interrupt, the I2S word clock
+and the amplifier's enable on this board.
 
 - [ESPHome mipi_spi](https://esphome.io/components/display/mipi_spi/), model `S3BOX`: the panel's init sequence, its
   size, its mirroring and its chip select and data/command pins.
 - [ESPHome's BOX-3 package](https://github.com/esphome/wake-word-voice-assistants/tree/main/esp32-s3-box-3): the
-  display, the backlight, the I2C bus and the PSRAM.
+  display, the backlight, the I2C bus, the PSRAM and the audio's codecs, pins and amplifier.
 - [Espressif's board support package](https://github.com/espressif/esp-bsp/tree/master/bsp/esp-box-3): the touch
   controller and its interrupt pin.
 
@@ -93,6 +109,7 @@ is a strapping pin of the ESP32-S3, wired to the touch panel's interrupt on this
 2. Correct colours lying down and standing up (red and blue not swapped), and nothing shifted at the edges.
 3. Taps near each corner and in the middle, slider drags and edge swipes, both ways up.
 4. Dimming from 10 to 100 %, standby going dark and waking on a touch, and night mode.
-5. `sensor.<screen>_heap_free` with a full layout, any reset or Wi-Fi drop, and how long the screen stayed running.
+5. A sound from the speaker, and whether a voice assistant hears its wake word and answers.
+6. `sensor.<screen>_heap_free` with a full layout, any reset or Wi-Fi drop, and how long the screen stayed running.
 
 Do not publish Wi-Fi passwords or API/OTA keys with logs.
