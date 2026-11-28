@@ -18,7 +18,7 @@ const plugin = (id: string, more: Partial<Plugin> = {}): Plugin => ({
   permissions: { home_assistant: [], network: [] }, readme: { en: "" }, languages: ["en"], attributes: [], source: "index", ...more,
 });
 const screen = (id: string, more: Partial<Screen> = {}) =>
-  ({ id, name: id[0].toUpperCase() + id.slice(1), node: id, online: true, board: "guition", firmware: "0.52.0", pictures: true, layout: {},
+  ({ id, name: id[0].toUpperCase() + id.slice(1), node: id, online: true, board: "guition", firmware: "0.52.0", pictures: true, psram: true, layout: {},
      update: { profile: `${id}.yaml` }, ...more }) as unknown as Screen;
 const installed = (id: string, more: Partial<Installed> = {}): Installed => ({ id, version: "1.0.0", source: "index", state: "active", ...more });
 const hall = screen("hall"), desk = screen("desk");
@@ -162,7 +162,7 @@ describe("a plugin's state", () => {
       { hall: [installed("bus"), installed("clock", { state: "failed" }), installed("lab", { source: "folder" })] });
     const status = (id: string, on = hall) => plugins.statusOn(plugins.index.find((p) => p.id === id) || plugins.testsOn(on).find((p) => p.id === id)!, on).kind;
     expect([status("bus"), status("clock"), status("lab")]).toEqual(["update", "failed", "test"]);
-    expect(status("big", screen("cyd", { pictures: false }))).toBe("misfit");
+    expect(status("big", screen("cyd", { pictures: false, psram: false }))).toBe("misfit");
     useInventoryStore().inventory.builds = { hall: { by: "plugins", state: "queued", plugins: ["bus"], file: "hall.yaml" } };
     expect(plugins.statusOn(plugins.index[0], hall)).toEqual({ kind: "building", label: t("editor.plugins.state.queued") });
     useInventoryStore().inventory.builds = {};
@@ -190,7 +190,7 @@ describe("a plugin's state", () => {
     const lab = plugins.allTests()[0];
     expect(plugins.statusOverall(lab)).toEqual({ kind: "test", label: t("editor.plugins.state.test_on", { name: "Hall" }) });
     expect(plugins.statusOverall(plugins.index[2]).kind).toBe("");
-    useInventoryStore().inventory.screens = [screen("cyd", { pictures: false })];
+    useInventoryStore().inventory.screens = [screen("cyd", { pictures: false, psram: false })];
     expect(plugins.statusOverall(plugins.index[1])).toEqual({ kind: "misfit", label: t("editor.plugins.state.fits_none") });
     useInventoryStore().inventory.builds = { cyd: { by: "plugins", state: "running", plugins: ["new"], file: "cyd.yaml" } };
     expect(plugins.statusOverall(plugins.index[2]).kind).toBe("building");

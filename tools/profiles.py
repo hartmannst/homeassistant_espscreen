@@ -141,6 +141,13 @@ def wide_slots(board):
     return any(path.name == 'flash-4mb.yaml' for path in chain(BOARDS[board]))
 
 
+def psram(board):
+    """Whether a board has PSRAM: one of its files has the top-level `psram:` block. A plugin that needs PSRAM
+    (`requires.psram`) fits a screen of this board by it; whether the board draws pictures is a separate question
+    (the camera's sizes), since a board can have PSRAM and still no room for a picture (the ESP32-S3-BOX-3)."""
+    return any(re.search(r'(?m)^psram:', path.read_text()) for path in chain(BOARDS[board]))
+
+
 def battery(board):
     """Whether a screen of this board has a battery the top bar can show (firmware 0.41.0, docs/BATTERY.md): one of its
     files has a sensor in Home Assistant's `battery` device class, which the firmware finds itself

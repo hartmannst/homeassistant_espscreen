@@ -13,7 +13,7 @@ const plugin = (more: Partial<Plugin> = {}): Plugin => ({
   permissions: { home_assistant: [], network: [] }, readme: { en: "" }, languages: ["en"], attributes: [], ...more,
 });
 const screen = (board: string, more: Partial<Screen> = {}) =>
-  ({ id: `text.${board}`, name: board, online: true, board, firmware: "0.52.0", pictures: board !== "cyd", layout: {}, ...more }) as Screen;
+  ({ id: `text.${board}`, name: board, online: true, board, firmware: "0.52.0", pictures: board !== "cyd", psram: board !== "cyd", layout: {}, ...more }) as Screen;
 
 describe("plugins", () => {
   it("takes the releases of a changelog after the screen's version, up to the one on offer", () => {
@@ -77,6 +77,8 @@ describe("plugins", () => {
     const needsPsram = plugin({ requires: { psram: true } });
     expect(fit(needsPsram, screen("cyd"))).toEqual({ ok: false, reason: "psram" });
     expect(fit(needsPsram, screen("guition"))).toEqual({ ok: true });
+    // A board with PSRAM that draws no pictures (the ESP32-S3-BOX-3, the Waveshare 2.8) takes it too.
+    expect(fit(needsPsram, screen("waveshare28", { pictures: false, psram: true }))).toEqual({ ok: true });
   });
 
   it("asks for newer firmware when the add-on says the plugin's API is newer than its own", () => {

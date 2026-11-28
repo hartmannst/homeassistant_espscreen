@@ -477,7 +477,7 @@ export function fit(plugin: Plugin, screen: Screen | null, known: Record<string,
   if (plugin.blocked) return { ok: false, reason: "blocked" };
   if (plugin.fits_api === false) return { ok: false, reason: "firmware" };
   if (plugin.boards !== "any" && !(screen.board && plugin.boards.includes(screen.board))) return { ok: false, reason: "board" };
-  if (plugin.requires.psram && !screen.pictures) return { ok: false, reason: "psram" };
+  if (plugin.requires.psram && !screen.psram) return { ok: false, reason: "psram" };
   const reason = known[plugin.id];
   if (reason) return { ok: false, reason };
   // The first plugin on a screen brings the plugin host along (`hostless`: the screen runs none yet).

@@ -5288,6 +5288,8 @@ def create_app(manager, development=False):
             # memory for them say so with their camera sizes (boards.json); the firmware that draws them is a
             # separate question the editor asks by version, so an older screen still learns what an update brings.
             screen['pictures'] = board_of(screen) in picture_question.BOXES
+            # Whether the board has PSRAM (boards.json `psram`): what a plugin that needs it is fitted by in the editor.
+            screen['psram'] = bool(SHAPES.get(board_of(screen), {}).get('psram'))
             screen['alert_action'] = alert_service(screen.get('node'))
             screen['dismiss_action'] = alert_service(screen.get('node'), 'dismiss_alert')
             screen['doorbell'] = manager.doorbell_kind(screen)

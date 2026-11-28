@@ -394,6 +394,8 @@ moves a screen to another origin unless the person switches in the plugin's deta
 
 ## What comes along
 
+`requires.psram` asks for a board with PSRAM: boards.json `psram`, true where one of the board's files has the
+`psram:` block (`profiles.psram`). It is not the camera's sizes, since a board can have PSRAM and no room for a picture.
 `requires.plugins` names plugins a plugin needs: they come along from the index, the newest that fits the screen.
 `requires.features` names features (`plugin_manifest.FEATURES`: speaker, microphone, media player, camera, camera
 sensor, Bluetooth), each a promise about one ESPHome id (`ts_speaker`, ...), which a board brings (boards.json

@@ -562,6 +562,9 @@ class Boards(unittest.TestCase):
         entry.manifest = pm.check(manifest(requires={'psram': True}), ENGLISH)
         self.assertEqual(fits({'board': 'cyd'}), 'psram')
         self.assertIsNone(fits({'board': 'guition'}))
+        # A board with PSRAM and no camera sizes (no room for a picture) takes it too, by its `psram:` block.
+        self.assertIsNone(fits({'board': 'waveshare28'}))
+        self.assertIsNone(fits({'board': 'freenovefnk0104s'}))
 
 
 class ReadWhole(unittest.IsolatedAsyncioTestCase):
