@@ -4,8 +4,9 @@
 # microphone is on (AUDIO_MIC_INPUT) and the reference's gain (AUDIO_REFERENCE_GAIN, the board's attenuator). The part
 # turns that into the microphone `ts_microphone` and the speaker `ts_speaker_out` the features build on, over a
 # transport. On the bus it shares with the speaker's codec: "aec" (es7210/aec.yaml), both ways at once with echo
-# cancellation, which the reference makes possible and so the default; or "i2s" (es7210/i2s.yaml), ESPHome's own I2S bus
-# one way at a time, without the AEC libraries. On a bus of its own beside the speaker's (the board also declares
+# cancellation, which the reference makes possible and so the default; "i2s" (es7210/i2s.yaml), ESPHome's own I2S bus
+# one way at a time, without the AEC libraries; or "shared" (es7210/shared.yaml), two of the chip's I2S ports on the
+# bus's clocks, both ways at once without echo cancelling and without the AEC libraries. On a bus of its own beside the speaker's (the board also declares
 # AUDIO_MIC_MCLK_PIN, AUDIO_MIC_BCLK_PIN and AUDIO_MIC_LRCLK_PIN): "split" (es7210/split.yaml), ESPHome's own I2S on
 # both buses, both ways at once without echo cancelling; or "split-aec" (es7210/split-aec.yaml), the same with the
 # reference and echo cancelling. A screen's Override YAML picks another with AUDIO_TRANSPORT (docs/P4_AUDIO.md).
@@ -28,6 +29,7 @@ substitutions:
   AUDIO_MIC_DC_OFFSET: "false"                  # the plain I2S microphone's DC offset taken out (ESPHome's own option)
   AUDIO_I2S_SAMPLE_RATE: "48000"                # the speaker's rate on the plain I2S bus
   AUDIO_SPEAKER_BUFFER: "100ms"
+  AUDIO_LRCLK_STRAPPING: "false"                # the word clock on a strapping pin, wired so (es7210/shared.yaml)
 
 audio_adc:
   - platform: es7210_extended

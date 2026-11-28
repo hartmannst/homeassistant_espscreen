@@ -1,0 +1,44 @@
+# The ES7210's transport on its speaker's clocks (parts/es7210.yaml, AUDIO_TRANSPORT "shared"): one I2S bus on the board,
+# both ways at once, without echo cancelling and without the AEC libraries. Two of the chip's I2S ports stand on the
+# bus's three clock pins, the microphones' port giving the clocks and the speaker's following them (ESPHome's
+# `i2s_mode: secondary`), as the Guition panels' ES8311 runs it (parts/es8311/i2s.yaml). On one port (es7210/i2s.yaml)
+# ESPHome's microphone and speaker lock the bus in turn, and a speaker that found it locked tried again a second later
+# ("Parent bus is busy" in the log, a short sound lost, on an ESP32-S3-BOX-3). Both ports run at the one rate the clocks
+# give, AUDIO_I2S_SAMPLE_RATE.
+packages:
+  audio: !include ../../../features/audio.yaml
+
+substitutions:
+  AUDIO_SAMPLE_RATE: ${AUDIO_I2S_SAMPLE_RATE}
+  AUDIO_HALF_DUPLEX: "false"
+  AUDIO_MIC_BUS: ts_mic_bus
+  # The clocks come from the microphones' port, which ESPHome runs only while something listens; a speaker without them
+  # plays nothing. So the board listens from the start, under everything that reads the microphone (ESPHome counts its
+  # listeners): the speaker plays whether a voice assistant listens or not. Microphone off under Extras still mutes it.
+  BOOT_MICROPHONE_PART: |-
+    id(ts_microphone)->start();
+
+i2s_audio:
+  - id: ts_mic_bus
+    i2s_mclk_pin: {number: "${AUDIO_MCLK_PIN}", allow_other_uses: true}
+    i2s_bclk_pin: {number: "${AUDIO_BCLK_PIN}", allow_other_uses: true}
+    i2s_lrclk_pin: {number: "${AUDIO_LRCLK_PIN}", allow_other_uses: true, ignore_strapping_warning: "${AUDIO_LRCLK_STRAPPING}"}
+  - id: ts_speaker_bus
+    i2s_mclk_pin: {number: "${AUDIO_MCLK_PIN}", allow_other_uses: true}
+    i2s_bclk_pin: {number: "${AUDIO_BCLK_PIN}", allow_other_uses: true}
+    i2s_lrclk_pin: {number: "${AUDIO_LRCLK_PIN}", allow_other_uses: true, ignore_strapping_warning: "${AUDIO_LRCLK_STRAPPING}"}
+
+# The converter at the voice's rate, the microphone on the slot of its input.
+audio_adc:
+  - id: !extend ts_audio_adc
+    sample_rate: ${AUDIO_I2S_SAMPLE_RATE}
+
+microphone:
+  - id: !extend ts_microphone
+    channel: ${AUDIO_MIC_CHANNEL}
+    correct_dc_offset: ${AUDIO_MIC_DC_OFFSET}
+
+speaker:
+  - id: !extend ts_speaker_out
+    i2s_mode: secondary
+    buffer_duration: ${AUDIO_SPEAKER_BUFFER}

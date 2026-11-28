@@ -45,9 +45,13 @@ The remote package is `packages/esp32s3box3.yaml` and the checkout entry `checko
 - LVGL draws through a quarter of the screen (`LVGL_BUFFER_SIZE: "25%"`).
 - Audio (`packages/hardware/esp32-s3-box-3-audio.yaml`): the speaker, the microphone and the screen's media player
   (`ts_speaker`, `ts_microphone`, `ts_media_player`), with Microphone gain and Automatic gain under Extras. The speaker
-  and the microphones share one I2S bus and take turns, as in ESPHome's own BOX-3 package (`AUDIO_TRANSPORT: "i2s"`):
-  while the screen plays a sound, the microphone pauses and listens again after. The amplifier is on only while sound
-  plays. There is no echo cancelling. It needs the ES7210's MIC3 to carry the speaker's output as a reference, and
+  and the microphones are on one I2S bus, and the firmware runs it with two of the ESP32-S3's I2S ports on the same
+  clock pins (`AUDIO_TRANSPORT: "shared"`, `parts/es7210/shared.yaml`): the microphones' port gives the clocks, the
+  speaker's follows them, so the screen listens and speaks at the same time and the microphones listen from the start.
+  With one port, as ESPHome's own BOX-3 package has it (`AUDIO_TRANSPORT: "i2s"` in a screen's Override YAML), the two
+  take turns: a sound found the bus locked by the microphones ("Parent bus is busy" in the log), started a second late,
+  and a short one was lost. The whole bus runs at 16 kHz. The amplifier stays on, since the speaker's port runs all the
+  time. There is no echo cancelling. It needs the ES7210's MIC3 to carry the speaker's output as a reference, and
   neither ESPHome's package nor Espressif's BSP says that the BOX-3 is wired that way. The audio asks for ESPHome
   2026.9.0 or newer.
 - The mute key on top latches: a press lights a red LED until the next press. The firmware reads its state on GPIO1
@@ -80,7 +84,8 @@ while on the real unit the dock opens and closes as it should. That is still ope
 - An early BOX-3 with the TT21100 touch controller, which this board file does not drive.
 - Camera pictures, once the alert card has room for one lying down on 320 x 240 glass.
 - The audio on a real unit: a sound and a voice assistant's answer from the speaker, the wake word and speech through the
-  microphones, the microphone's gain, and whether the amplifier clicks at the start or the end of a sound.
+  microphones, the microphone's gain, no "Parent bus is busy" in the log, and whether the amplifier hisses between
+  sounds.
 - Whether the ES7210's MIC3 carries a playback reference. If it does, `AUDIO_TRANSPORT: "aec"` in a screen's Override
   YAML gives echo cancelling, as on the Waveshare P4 boards; its reference gain (`AUDIO_REFERENCE_GAIN`) is theirs and
   not measured here.

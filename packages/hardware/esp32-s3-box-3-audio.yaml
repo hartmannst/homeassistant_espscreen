@@ -1,5 +1,5 @@
-# ESP Screens - the audio of the Espressif ESP32-S3-BOX-3, declared: the parts and their pins, nothing else
-# (docs/PROFILES.md, "Parts"). For the board file packages/boards/espressif-esp32-s3-box-3.yaml.
+# ESP Screens - the audio of the Espressif ESP32-S3-BOX-3, declared: the parts and their pins, and the amplifier's
+# enable (docs/PROFILES.md, "Parts"). For the board file packages/boards/espressif-esp32-s3-box-3.yaml.
 #
 # As ESPHome's own BOX-3 package (esphome/wake-word-voice-assistants) and Espressif's BSP (esp-bsp, bsp/esp-box-3) wire
 # them: an ES8311 at 0x18 for the speaker and an ES7210 at 0x40 for the two microphones on its MIC1 and MIC2, both on
@@ -8,13 +8,15 @@
 # strapping pins of the ESP32-S3, wired so on this board. The mute key on top latches in hardware (a press mutes the
 # microphones and lights a red LED until the next press) and reports its state on GPIO1, low while muted.
 #
-# The transport is the plain one (parts/es7210/i2s.yaml): ESPHome's own I2S bus, the speaker and the microphones taking
-# turns, as ESPHome's BOX-3 package runs them, and no echo cancelling. Whether the BOX-3 carries the speaker's output to
-# the ES7210's MIC3, which the transport "aec" needs as its reference, is not confirmed (docs/ESP32S3BOX3.md).
+# The transport is "shared" (parts/es7210/shared.yaml): two of the ESP32-S3's I2S ports on the bus's clocks, the
+# microphones' giving them and the speaker's following, so the screen listens and speaks at the same time. On one port
+# (the transport "i2s", as ESPHome's own BOX-3 package runs it) the speaker found the bus locked by the microphones and
+# tried again a second later, and a short sound was lost ("Parent bus is busy", 2026-11-28). No echo cancelling: whether
+# the BOX-3 carries the speaker's output to the ES7210's MIC3, which the transport "aec" needs as its reference, is not
+# confirmed (docs/ESP32S3BOX3.md).
 packages:
   microphones: !include parts/es7210.yaml
   speaker: !include parts/es8311.yaml
-  amplifier: !include parts/amplifier.yaml
   controls: !include parts/es7210-controls.yaml
   mute: !include parts/mute-latch.yaml
 
@@ -28,18 +30,26 @@ substitutions:
   AUDIO_I2C: touch_bus
   AUDIO_MCLK_PIN: GPIO2
   AUDIO_BCLK_PIN: GPIO17
-  AUDIO_LRCLK_PIN:
-    number: GPIO45
-    ignore_strapping_warning: true
+  AUDIO_LRCLK_PIN: GPIO45
+  AUDIO_LRCLK_STRAPPING: "true"
   AUDIO_DOUT_PIN: GPIO15
   AUDIO_DIN_PIN: GPIO16
   AUDIO_MIC_ALC: "true"
-  AUDIO_AMPLIFIER_PIN:
-    number: GPIO46
-    ignore_strapping_warning: true
   MUTE_LATCH_PIN: GPIO1
-  AUDIO_TRANSPORT: "i2s"
-  AUDIO_I2S_SAMPLE_RATE: "16000"                # the whole bus at the voice's rate, as on the Waveshare P4 boards
+  AUDIO_TRANSPORT: "shared"
+  AUDIO_I2S_SAMPLE_RATE: "16000"                # the whole bus at the voice's rate, the speaker's port too
   # The reference's gain on MIC3, for a screen's Override YAML that tries the transport "aec": the Waveshare P4 boards'
   # value, not measured on a BOX-3.
   AUDIO_REFERENCE_GAIN: "24dB"
+
+# The speaker amplifier's enable, GPIO46, high for on. The speaker's port runs all the time on the microphones' clocks,
+# in silence between sounds, so the amplifier stays on, as on the Guition panels and the reTerminal D1001 (switching it
+# with every sound cut off the start of a short one there).
+switch:
+  - platform: gpio
+    id: board_speaker_amp
+    internal: true
+    pin:
+      number: GPIO46
+      ignore_strapping_warning: true
+    restore_mode: ALWAYS_ON
