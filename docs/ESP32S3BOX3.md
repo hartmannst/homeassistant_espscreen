@@ -9,8 +9,8 @@ on a BOX-3 of their own with no changes to the board file (below). The board sta
 accepted on hardware for a release: one unit has run it so far.
 
 The board file also brings the BOX-3's speaker (ES8311 and an amplifier) and its two microphones (ES7210), so plugins
-that need a speaker, a microphone or a media player fit it, such as a voice assistant. The mute button and the sensors
-of its dock are not used yet.
+that need a speaker, a microphone or a media player fit it, such as a voice assistant, and its mute key. The sensors of its
+dock are not used yet.
 
 ## Which BOX-3
 
@@ -50,6 +50,11 @@ The remote package is `packages/esp32s3box3.yaml` and the checkout entry `checko
   plays. There is no echo cancelling. It needs the ES7210's MIC3 to carry the speaker's output as a reference, and
   neither ESPHome's package nor Espressif's BSP says that the BOX-3 is wired that way. The audio asks for ESPHome
   2026.9.0 or newer.
+- The mute key on top latches: a press lights a red LED until the next press. The firmware reads its state on GPIO1
+  (`packages/hardware/parts/mute-latch.yaml`, low while muted, as Espressif's BSP has the key active low) and follows it
+  with the Microphone switch: off while the key is latched, on again when it is let go. Home Assistant also gets the
+  diagnostic sensor Microphone mute key. Turning the Microphone on in software while the key is latched does not make
+  the screen hear, if the key cuts the microphones in hardware as the LED suggests.
 
 ## Tried on a real unit
 
@@ -79,7 +84,9 @@ while on the real unit the dock opens and closes as it should. That is still ope
 - Whether the ES7210's MIC3 carries a playback reference. If it does, `AUDIO_TRANSPORT: "aec"` in a screen's Override
   YAML gives echo cancelling, as on the Waveshare P4 boards; its reference gain (`AUDIO_REFERENCE_GAIN`) is theirs and
   not measured here.
-- The mute button (GPIO1) and the dock's sensors.
+- The mute key on a real unit: that GPIO1 reads low while the red LED is on, that the Microphone switch follows it both
+  ways, and whether the key cuts the microphones in hardware.
+- The dock's sensors.
 
 ## Hardware references
 
@@ -92,6 +99,7 @@ while on the real unit the dock opens and closes as it should. That is still ope
 | Audio codecs (I2C, the touch panel's bus) | ES8311 at 0x18 (speaker), ES7210 at 0x40 (microphones on MIC1 and MIC2) |
 | Audio (I2S, one bus) | MCLK GPIO2, BCLK GPIO17, LRCLK GPIO45, speaker data GPIO15, microphone data GPIO16 |
 | Speaker amplifier | enable GPIO46, high for on |
+| Mute key | its latched state on GPIO1, low while muted |
 
 GPIO3, GPIO45 and GPIO46 are strapping pins of the ESP32-S3, wired to the touch panel's interrupt, the I2S word clock
 and the amplifier's enable on this board.
@@ -110,6 +118,7 @@ and the amplifier's enable on this board.
 3. Taps near each corner and in the middle, slider drags and edge swipes, both ways up.
 4. Dimming from 10 to 100 %, standby going dark and waking on a touch, and night mode.
 5. A sound from the speaker, and whether a voice assistant hears its wake word and answers.
-6. `sensor.<screen>_heap_free` with a full layout, any reset or Wi-Fi drop, and how long the screen stayed running.
+6. The mute key: the red LED, the sensor Microphone mute key and the Microphone switch, after a press and after the next.
+7. `sensor.<screen>_heap_free` with a full layout, any reset or Wi-Fi drop, and how long the screen stayed running.
 
 Do not publish Wi-Fi passwords or API/OTA keys with logs.

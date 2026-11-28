@@ -6,8 +6,8 @@
 # instead; the BSP tells them apart by which chip answers on I2C. This file is for the GT911 units (docs/ESP32S3BOX3.md).
 #
 # Its speaker (ES8311 and its amplifier) and its two microphones (ES7210) are the board's audio, on ESPHome's own I2S
-# bus one way at a time (parts/es7210/i2s.yaml). The mute button and the sensors of its dock are not part of this file
-# yet.
+# bus one way at a time (parts/es7210/i2s.yaml), with its mute key (parts/mute-latch.yaml). The sensors of its dock are
+# not part of this file yet.
 #
 # A board file is the board's hardware, the facts the shared tree takes from it (its glass and its grid), and the
 # features it has; docs/PROFILES.md says how the files of a screen fit together. Two entry files include this one:
@@ -24,7 +24,7 @@ packages:
   self_test: !include ../features/self-test.yaml
   snapshot: !include ../features/snapshot.yaml
   # The speaker and the two microphones (hardware/esp32-s3-box-3-audio.yaml): the codecs, the transport, the microphone
-  # settings and the amplifier.
+  # settings, the amplifier and the mute key.
   audio: !include ../hardware/esp32-s3-box-3-audio.yaml
 
 substitutions:

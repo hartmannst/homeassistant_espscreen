@@ -1,0 +1,31 @@
+# ESP Screens - a microphone mute key that latches in hardware and reports its state on a pin, low while muted (a part:
+# docs/PROFILES.md, "Parts"). The ESP32-S3-BOX-3's mute key: a press mutes the microphones and lights a red LED until the
+# next press, and the board reads which it is on MUTE_LATCH_PIN. The board declares the pin. The part follows the latch
+# with the Microphone switch (features/audio-player.yaml, ts_microphone_on), so Home Assistant, the app and the screen's
+# settings page show the microphone off while the key holds it so. A Microphone switched on in software while the key is
+# latched stays deaf: the hardware wins.
+binary_sensor:
+  - platform: gpio
+    id: board_mute_latch
+    name: "Microphone mute key"
+    icon: "mdi:microphone-off"
+    entity_category: diagnostic
+    pin:
+      number: ${MUTE_LATCH_PIN}
+      inverted: true
+      mode: INPUT
+    # A latch, not a contact: only a key that is still on its way between the two states is filtered out.
+    filters:
+      - delayed_on_off: 20ms
+    on_state:
+      - lambda: |-
+          // Latched: the microphone is off. Let go: it is on again, but only where the key had turned it off, so a
+          // Microphone switched off in software and kept over a restart stays off at the first reading.
+          static bool held = false;
+          if (x) {
+            held = true;
+            id(ts_microphone_on).turn_off();
+          } else if (held) {
+            held = false;
+            id(ts_microphone_on).turn_on();
+          }

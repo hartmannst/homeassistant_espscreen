@@ -5,7 +5,8 @@
 # them: an ES8311 at 0x18 for the speaker and an ES7210 at 0x40 for the two microphones on its MIC1 and MIC2, both on
 # the touch panel's I2C bus (GPIO8, GPIO18); one I2S bus for both (MCLK GPIO2, BCLK GPIO17, LRCLK GPIO45, speaker data
 # GPIO15, microphone data GPIO16); and the speaker amplifier's enable on GPIO46, high for on. GPIO45 and GPIO46 are
-# strapping pins of the ESP32-S3, wired so on this board.
+# strapping pins of the ESP32-S3, wired so on this board. The mute key on top latches in hardware (a press mutes the
+# microphones and lights a red LED until the next press) and reports its state on GPIO1, low while muted.
 #
 # The transport is the plain one (parts/es7210/i2s.yaml): ESPHome's own I2S bus, the speaker and the microphones taking
 # turns, as ESPHome's BOX-3 package runs them, and no echo cancelling. Whether the BOX-3 carries the speaker's output to
@@ -15,6 +16,7 @@ packages:
   speaker: !include parts/es8311.yaml
   amplifier: !include parts/amplifier.yaml
   controls: !include parts/es7210-controls.yaml
+  mute: !include parts/mute-latch.yaml
 
 esphome:
   # The audio (the speaker_source media player and the resamplers of features/audio-player.yaml) asks for more ESPHome
@@ -35,6 +37,7 @@ substitutions:
   AUDIO_AMPLIFIER_PIN:
     number: GPIO46
     ignore_strapping_warning: true
+  MUTE_LATCH_PIN: GPIO1
   AUDIO_TRANSPORT: "i2s"
   AUDIO_I2S_SAMPLE_RATE: "16000"                # the whole bus at the voice's rate, as on the Waveshare P4 boards
   # The reference's gain on MIC3, for a screen's Override YAML that tries the transport "aec": the Waveshare P4 boards'
