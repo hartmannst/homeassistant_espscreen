@@ -147,7 +147,8 @@
   "compact": [
    "CYD",
    "Hosyond",
-   "Waveshare"
+   "Waveshare",
+   "Espressif"
   ],
   "standard": [
    "Guition",

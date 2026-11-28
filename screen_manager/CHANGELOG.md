@@ -4,6 +4,7 @@
 - **The Waveshare ESP32-S3-Touch-LCD-2.8 joins New screen, experimental.** The V1 board (CST328 touch) is offered as Waveshare · 2.8 inch, with two columns of three tiles lying down. It builds with ESPHome 2026.9.0 or newer, and its picture and touch were tried on a V1 board. Its battery, speaker and motion sensor are not used yet, and the V2 board with CST3530 touch is not this one.
 - **A long tile name or second line rolls by.** Where a tile's name or the line under it is too long for the tile, it now scrolls past slowly, round and round, instead of ending in dots, so you can read all of it. Two switches in the tile's settings, under Second line, turn it off for the name or the line. Screens show it after their update.
 - **New screen can point you to a screen to buy.** Under the recommended boards, Buy a recommended screen? shows the ones with a shop link on the Tessera website, with a photo and the discount, such as 5% off the reTerminal D1001 and the SenseCAP Indicator at Seeed Studio. These are affiliate links: you pay the same or less, and a small part of the sale goes to Tessera's development.
+- **A new board, experimental: the Espressif ESP32-S3-BOX-3**, a 2.4-inch ESP32-S3 board with 320 x 240 glass, GT911 touch, a dimmable backlight and 16 MB PSRAM, as a screen only. Choose it under New screen, as Espressif.
 
 ## 0.4.109 (firmware 0.68.0)
 

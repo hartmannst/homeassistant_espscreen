@@ -305,3 +305,11 @@ waveshare28:
   status: experimental
   # The V1 board with CST328 touch, as a screen only: its battery, speaker and motion sensor are not in its file yet
   # (docs/WAVESHARE28.md). The V2 board with CST3530 touch is not this board.
+
+esp32s3box3:
+  file: espressif-esp32-s3-box-3.yaml
+  name: Espressif
+  model: ESP32-S3-BOX-3
+  status: experimental
+  # Espressif's ESP32-S3-BOX-3 with GT911 touch, as a screen only: its speaker, microphones and dock sensors are not in
+  # its file yet (docs/ESP32S3BOX3.md). Early units with a TT21100 touch panel are not this board.
