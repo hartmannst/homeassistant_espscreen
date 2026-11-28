@@ -72,6 +72,10 @@ The remote package is `packages/esp32s3box3.yaml` and the checkout entry `checko
 - After several resets the touch panel keeps answering, with the GT911 starting after the display (above).
 - The top bar takes twelve items, as on every board with PSRAM, but the glass's width shows about eight lying down,
   with icons alone (`content: icon`); the ninth left the bar.
+- The audio with the voice assistant plugin (2026-11-28): sounds and answers from the speaker, the wake word and speech
+  through the microphones, on the transport "shared" with no "Parent bus is busy" in the log.
+- The mute key: the red LED, the sensor Microphone mute key and the Microphone switch follow it both ways, so GPIO1 reads
+  low while muted.
 - Memory over 31 hours without a restart, with a page of tiles: about 183 KB of internal heap free, 182 KB at the
   lowest.
 
@@ -83,14 +87,11 @@ while on the real unit the dock opens and closes as it should. That is still ope
 
 - An early BOX-3 with the TT21100 touch controller, which this board file does not drive.
 - Camera pictures, once the alert card has room for one lying down on 320 x 240 glass.
-- The audio on a real unit: a sound and a voice assistant's answer from the speaker, the wake word and speech through the
-  microphones, the microphone's gain, no "Parent bus is busy" in the log, and whether the amplifier hisses between
-  sounds.
+- Whether the amplifier, on all the time, hisses between sounds, and the microphone's gain for a voice across a room.
 - Whether the ES7210's MIC3 carries a playback reference. If it does, `AUDIO_TRANSPORT: "aec"` in a screen's Override
   YAML gives echo cancelling, as on the Waveshare P4 boards; its reference gain (`AUDIO_REFERENCE_GAIN`) is theirs and
   not measured here.
-- The mute key on a real unit: that GPIO1 reads low while the red LED is on, that the Microphone switch follows it both
-  ways, and whether the key cuts the microphones in hardware.
+- Whether the mute key cuts the microphones in hardware, as its LED suggests.
 - The dock's sensors.
 
 ## Hardware references
