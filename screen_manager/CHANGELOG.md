@@ -5,6 +5,10 @@
 - **The Waveshare ESP32-S3-Touch-LCD-2.8 joins New screen, experimental.** The V1 board (CST328 touch) is offered as Waveshare · 2.8 inch, with two columns of three tiles lying down. It builds with ESPHome 2026.9.0 or newer, and its picture and touch were tried on a V1 board. Its battery, speaker and motion sensor are not used yet, and the V2 board with CST3530 touch is not this one.
 - **A new board, experimental: the Espressif ESP32-S3-BOX-3**, a 2.4-inch ESP32-S3 board with 320 x 240 glass, GT911 touch, a dimmable backlight and 16 MB PSRAM, as a screen only. Choose it under New screen, as Espressif.
 
+## 0.4.112 (firmware 0.71.0)
+
+- **A screen with a speaker no longer restarts when a sound starts.** A screen with a speaker could restart as a sound started to play, more often the more sounds it played: a tap sound, a ring, a chime, an alert's sound or a live camera's sound. On a Guition 7-inch with the tap sound and a camera with sound it came after 20 to 30 taps. ESPHome's speaker prepares its buffer as it starts, and the screen handed it the first piece of a sound at that very moment. The screen now waits until the speaker runs, a few hundredths of a second, before it hands it a sound.
+
 ## 0.4.111 (firmware 0.70.0)
 
 - **An emoji in a title or a name is an icon, and no longer an empty box.** A calendar of birthdays writes its events with a cake in front, and a screen showed an empty box there, because its fonts have letters and no emoji. A screen now shows the icon that stands for the emoji (a cake, a party popper, a gift, a star, a plane, a car, a house, a dog, the sun: about a hundred icons for some two hundred emoji), in an event's title, place and notes, a tile's name, a sensor's state, a track's title, a to-do item and the top bar. An emoji without an icon, and any other character a screen cannot draw, is left out of the text. A screen that has not been updated yet shows the text without the emoji. A select's options, a light's effects and a player's sources stay as Home Assistant names them.
