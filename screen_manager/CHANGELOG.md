@@ -4,6 +4,7 @@
 - **A plugin that needs PSRAM fits every board that has it.** The Plugins page asked whether a board draws camera pictures instead of whether it has PSRAM, so on boards with PSRAM but without camera pictures, such as the Waveshare 2.8 and 3.5 and the Freenove FNK0104S, a plugin like the voice assistant said "Needs PSRAM". It now goes by the board's PSRAM.
 - **The Waveshare ESP32-S3-Touch-LCD-2.8 joins New screen, experimental.** The V1 board (CST328 touch) is offered as Waveshare · 2.8 inch, with two columns of three tiles lying down. It builds with ESPHome 2026.9.0 or newer, and its picture and touch were tried on a V1 board. Its battery, speaker and motion sensor are not used yet, and the V2 board with CST3530 touch is not this one.
 - **A new board, experimental: the Espressif ESP32-S3-BOX-3**, a 2.4-inch ESP32-S3 board with 320 x 240 glass, GT911 touch, a dimmable backlight and 16 MB PSRAM, as a screen only. Choose it under New screen, as Espressif.
+- **The reTerminal Sticky is stable and recommended.** Seeed's 3.97-inch e-paper screen (the SSD1677 panel) joins the recommended boards at the top of New screen.
 
 ## 0.4.112 (firmware 0.71.0)
 
