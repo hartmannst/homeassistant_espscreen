@@ -34,10 +34,6 @@
       "look": "standard"
     },
     {
-      "dpi": 167,
-      "look": "compact"
-    },
-    {
       "dpi": 170,
       "look": "standard"
     },
@@ -78,5 +74,5 @@
       "look": "standard"
     }
   ],
-  "plugin_abi": "6c36b7b48fe576e7"
+  "plugin_abi": "b67fbc091c933a94"
 }

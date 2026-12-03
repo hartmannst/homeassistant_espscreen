@@ -143,6 +143,7 @@ import {{ humidityText, readingText, stateText, temperatureText }} from "{model 
 import {{ cardHead, cardLook, cardPanel, cardRoom, circleIcon, inkBox }} from "{model / 'card-layout'}";
 import {{ climateLayout, tallAction, tallLayout }} from "{model / 'tall-layout'}";
 import {{ mediaLayout }} from "{model / 'media-layout'}";
+import {{ mediaLargeLayout, mediaLargeShown, mm }} from "{model / 'media-large'}";
 import {{ vacuumLayout, vacuumMetrics }} from "{model / 'vacuum-tile'}";
 import {{ hsRgb, kelvinRgb, levelShown, luminosity, presetSizes, row as presetRow, shows }} from "{model / 'light-presets'}";
 import {{ insideMargins, sectionMetrics }} from "{model / 'sections'}";
@@ -965,6 +966,8 @@ int main() {{
 # binary_sensor BinarySensorDeviceClass), and one it does not have.
 HVAC_MODES = ('off', 'heat', 'cool', 'heat_cool', 'auto', 'dry', 'fan_only')
 HVAC_ACTIONS = (None, 'heating', 'cooling', 'idle', 'off', 'drying', 'fan', 'preheating', 'defrosting')
+# A water heater's operation modes, its states, and one of an integration's own.
+OPERATION_MODES = ('off', 'on', 'eco', 'electric', 'gas', 'heat_pump', 'performance', 'high_demand')
 HUMIDIFIER_ACTIONS = (None, 'humidifying', 'drying', 'idle', 'off')
 BINARY_CLASSES = ('', 'battery', 'battery_charging', 'carbon_monoxide', 'cold', 'connectivity', 'door', 'garage_door', 'gas', 'heat',
                   'light', 'lock', 'moisture', 'motion', 'moving', 'occupancy', 'opening', 'plug', 'power', 'presence', 'problem',
@@ -995,6 +998,9 @@ class TileText(unittest.TestCase):
                         stepper=bool(i % 2))
         cls.humidifiers = [{'state': state, 'action': action, 'current': current} for state in ('on', 'off') for action in HUMIDIFIER_ACTIONS
                            for current in (None, 41.5, 45, 41.25)]
+        cls.heaters = [{'state': state, 'action': None, 'current': current, 'target': target, 'sub': sub, 'stepper': stepper}
+                       for state in OPERATION_MODES for current in (None, 48.5) for target in (None, 55)
+                       for sub in ('auto', 'show:now', 'show:mode,target') for stepper in (False, True)]
         cls.binaries = [{'device_class': dc, 'state': state} for dc in BINARY_CLASSES for state in ('on', 'off')]
         with tempfile.TemporaryDirectory() as tmp:
             cls.ts = run_ts('''
@@ -1007,14 +1013,16 @@ console.log(JSON.stringify({
   climates: DATA.climates.map((c: any) => stateText("climate.x", live(c.state, { ...(c.action ? { hvac_action: c.action } : {}),
     ...(c.current !== null ? { current_temperature: c.current } : {}), ...(c.target !== null ? { temperature: c.target, supported_features: 1 } : {}) }),
     { controlled: true, sub: c.sub, stepper: c.stepper }, words)),
+  heaters: DATA.heaters.map((c: any) => stateText("water_heater.x", live(c.state, { ...(c.current !== null ? { current_temperature: c.current } : {}),
+    ...(c.target !== null ? { temperature: c.target, supported_features: 1 } : {}) }), { controlled: true, sub: c.sub, stepper: c.stepper }, words)),
   humidifiers: DATA.humidifiers.map((c: any) => stateText("humidifier.x", live(c.state, { ...(c.action ? { action: c.action } : {}),
     ...(c.current !== null ? { current_humidity: c.current } : {}) }), { controlled: true }, words)),
   binaries: DATA.binaries.map((b: any) => stateText("binary_sensor.x", live(b.state, { device_class: b.device_class }), {}, words)),
-}));''', {'temperatures': TEMPERATURES, 'humidities': HUMIDITIES, 'climates': cls.climates, 'humidifiers': cls.humidifiers,
+}));''', {'temperatures': TEMPERATURES, 'humidities': HUMIDITIES, 'climates': cls.climates, 'humidifiers': cls.humidifiers, 'heaters': cls.heaters,
                  'binaries': cls.binaries}, tmp)
             thermostats = ',\n'.join(f'  {{{json.dumps(domain)}, {json.dumps(c["state"])}, {json.dumps(c["action"] or "")}, {number(c["current"])}, '
                                      f'{number(c.get("target"))}, {json.dumps(c.get("sub", ""))}, {int(c.get("stepper", False))}}}'
-                                     for domain, cases in (('climate.x', cls.climates), ('humidifier.x', cls.humidifiers)) for c in cases)
+                                     for domain, cases in (('climate.x', cls.climates), ('humidifier.x', cls.humidifiers), ('water_heater.x', cls.heaters)) for c in cases)
             binaries = ',\n'.join(f'  {{{json.dumps(b["device_class"])}, {int(b["state"] == "on")}}}' for b in cls.binaries)
             cls.cpp = build_and_run(f'''#include "screen_text_en.h"
 #define THEME_TEST
@@ -1040,7 +1048,7 @@ int main() {{
   for (const auto &c : THERMOSTATS) {{
     runtime_tiles::Tile t; t.entity = c.entity; t.state = c.state; t.received = true; t.current = c.current;
     t.edit_extra().hvac_action = c.action;
-    if (t.domain() == "climate") {{
+    if (tile_controls::degrees(t)) {{
       t.target = c.target; t.supported = std::isfinite(c.target) ? 1 : 0;
       std::printf("status %s\\n", tile_controls::climate_tile_line(t, tile_controls::climate_parts(c.sub), c.stepper).c_str());
     }} else std::printf("status %s\\n", tile_controls::status_text(t).c_str());
@@ -1068,7 +1076,8 @@ int main() {{
     def test_a_thermostats_line_beside_its_controls(self):
         theirs = self.lines('status')
         self.same(self.climates, self.ts['climates'], theirs[:len(self.climates)], 'a climate: stateText is not climate_tile_line')
-        self.same(self.humidifiers, self.ts['humidifiers'], theirs[len(self.climates):], 'a humidifier: stateText is not status_text')
+        self.same(self.humidifiers, self.ts['humidifiers'], theirs[len(self.climates):len(self.climates) + len(self.humidifiers)], 'a humidifier: stateText is not status_text')
+        self.same(self.heaters, self.ts['heaters'], theirs[len(self.climates) + len(self.humidifiers):], 'a water heater: stateText is not climate_tile_line')
 
     def test_a_binary_sensors_state(self):
         self.same(self.binaries, self.ts['binaries'], self.lines('binary'), 'stateText is not binary_state_text')
@@ -1199,6 +1208,12 @@ for (const look of DATA.looks) {
       const m = mediaLayout({ large, art, clockW, titleH: look.title, artistH: look.artist, smallH: look.small, px }, width, height);
       out.push(`media ${m.wide ? 1 : 0} ${m.times ? 1 : 0} ${m.artist ? 1 : 0} ${[m.art, m.title, m.artistLine, m.bar, m.elapsed, m.total, m.prev, m.play, m.next, m.minus, m.volume, m.plus].map(r).join(" ")} ${m.artRadius}`);
     }
+    for (const keys of [0, 1, 3]) for (const volume of [false, true]) {
+      const shape = { dpi: look.dpi, look: look.look };
+      const l = mediaLargeLayout({ width, height, margin: Math.max(0, mm(shape, 4) - 12), gap: px(14), space: mm(shape, 3), key: px(66), play: px(84), bar: px(6), icon: look.small,
+        nameH: look.artist, lineH: volume ? look.small : 0, titleH: look.title * 2, artistH: look.title, keys, primary: keys === 3 ? 1 : keys - 1, volume }, keys ? 2 : 1, volume);
+      out.push(`large ${mediaLargeShown(shape, width, height) ? 1 : 0} ${l.wordsW} ${[l.icon, l.name, l.line, l.title, l.artist, l.bar, l.minus, l.plus, ...l.keys].map(r).join(" ")}`);
+    }
   }
 }
 console.log(JSON.stringify(out));''', data, tmp)
@@ -1210,6 +1225,7 @@ console.log(JSON.stringify(out));''', data, tmp)
 #include "components/smart_display/tall_tile.h"
 #include "components/smart_display/climate_tile.h"
 #include "components/smart_display/media_card.h"
+#include "components/smart_display/media_large.h"
 #include <array>
 #include <cstdio>
 struct Look {{ int dpi; const char *look; int name, state, circle; int faces[3]; int title, artist, small; }};
@@ -1254,6 +1270,17 @@ int main() {{
         for (const auto &b : {{m.art, m.title, m.artist_line, m.bar, m.elapsed, m.total, m.prev, m.play, m.next, m.minus, m.volume, m.plus}}) r(b);
         std::printf(" %d\\n", m.art_radius);
       }}
+      for (int keys : {{0, 1, 3}}) for (bool volume : {{false, true}}) {{
+        media_large::Metrics mm;
+        mm.width = width;mm.height = height;mm.margin = std::max(0, ui::mm(4) - 12);mm.gap = ui::px(14);mm.space = ui::mm(3);mm.key = ui::px(66);mm.play = ui::px(84);mm.bar = ui::px(6);
+        mm.icon = look.small;mm.name_h = look.artist;mm.line_h = volume ? look.small : 0;mm.title_h = look.title * 2;mm.artist_h = look.title;
+        mm.keys = keys;mm.primary = keys == 3 ? 1 : keys - 1;mm.volume = volume;
+        const auto l = media_large::layout(mm, keys ? 2 : 1, volume);
+        std::printf("large %d %d", media_large::shown(width, height, ui::mm(media_large::MIN_W_MM), ui::mm(media_large::MIN_H_MM)) ? 1 : 0, l.words_w);
+        for (const auto &b : {{l.icon, l.name, l.line, l.title, l.artist, l.bar, l.minus, l.plus}}) r(b);
+        for (int n = 0; n < keys; ++n) r(l.keys[n]);
+        std::printf("\\n");
+      }}
     }}
   }}
 }}
@@ -1281,6 +1308,10 @@ int main() {{
     def test_a_player_over_a_page_is_media_cards(self):
         fw = self.compare('media')
         self.assertEqual({line.split()[1] for line in fw}, {'0', '1'}, 'the wide and the stacked card are both met')
+
+    def test_a_large_cover_tile_is_media_larges(self):
+        fw = self.compare('large')
+        self.assertEqual({line.split()[1] for line in fw}, {'0', '1'}, 'sizes under and over the threshold are both met')
 
 
 class CardHead(unittest.TestCase):

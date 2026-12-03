@@ -18,7 +18,6 @@ ESPHome Device Builder is optional:
 | Guition, 4 inch | ESP32-S3-4848S040, 480×480, ST7701S and GT911 |
 | Guition, 10.1 inch V3 | JC8012P4A1 V3, 1280×800, JD9365 MIPI-DSI and GSL3680, rev3 ESP32-P4 ([details](JC8012P4A1.md)) |
 | reTerminal D1001, 8 inch | Seeed reTerminal D1001, 800×1280, JD9365 MIPI-DSI and GSL3670, ESP32-P4 ([details](RETERMINALD1001.md)) |
-| reTerminal Sticky, 3.97 inch e-paper | Seeed reTerminal Sticky with the SSD1677 panel, 800×480, four greys and GT911, ESP32-S3, battery ([details](RETERMINAL_STICKY.md)) |
 
 **More boards.** A proven board works but does less (a CYD has room for few tiles and no pictures). A new one runs on
 a few screens so far; an experimental one is built and rendered but not yet tried on the hardware. Expect rough edges
@@ -293,7 +292,7 @@ Click a tile and its settings open in a drawer on the right, with the preview
 still in view: a custom name, click behavior, a mini-slider, a large value, a graph
 (sensors), a weather forecast (weather), the size: **Normal**, **Double-width**, **1 × 2**, **2 × 2** (firmware 0.3.1+) or **Full
 page** (firmware 0.2.62+), and on a screen with more pages the **Page** it is on, to move it without dragging.
-A double-width tile for a climate, humidifier, switch, light, fan,
+A double-width tile for a climate, water heater, humidifier, switch, light, fan,
 vacuum, cover, media player, number, select, timer, scene, script, or button gets **direct
 control** on the right, like the rows in Home Assistant (for example temperature − / +,
 open/stop/close, volume with mute, a toggle); under **Direct control
@@ -314,7 +313,7 @@ Click **Save & send** to send your changes.
 - Light, switch, input_boolean, and fan: tap to turn on/off.
 - Long press a light: brightness, rainbow color, and white temperature, as far as
   the light supports those features.
-- Climate, humidifier, vacuum, and cover: tap to open the control card. Under **On tap**, choose **On / off**
+- Climate, water heater, humidifier, vacuum, and cover: tap to open the control card. Under **On tap**, choose **On / off**
   to open, close, or stop a cover with a tap instead (firmware 0.2.58+); holding it still opens the card.
   Tessera offers **On / off**, a small slider, and direct controls only when Home Assistant has
   the action for that entity. **Perform action** runs any action Home Assistant offers for the

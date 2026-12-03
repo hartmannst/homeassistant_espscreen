@@ -451,7 +451,14 @@ filled column is one calm shape, which is what a glass of ink is best at.
   at the left and plus at the right of one lying down, minus at the bottom and plus at the top of one standing up. A
   key is as thick as the control, so keys and room stand in one line with the same corners, and a sixth of the
   control's length, never less than a finger needs or more than the control is thick. A thin control, the slider
-  under a tile's name, is the room alone. A range that counts down lies the other way round, as LVGL draws it.
+  under a tile's name, is the room alone.
+- **A range that runs back** (a blind's position, which hangs from the top) lies the other way round and fills from
+  its lowest value, as LVGL fills it on a lit glass: an open blind is an empty level on its tile and on its card. Counted from the range's first end, the card
+  of an open blind was full (seen on the Sticky, 2026-12-03).
+- **A fill that counts down.** A blind's position fills by how far it is closed and counts how far it is open, as Home
+  Assistant's slider does (`inverted`: there the arrow keys up and right are always more open). Its maker says so
+  (`still_glass::counts_down`), and plus opens and minus closes everywhere, each at the end its step goes to: plus at
+  the top of one standing up, at the left of one lying down.
 - **What a tap picks.** A place in the room picks its step. The first quarter of the first step, and anything before
   it, picks none, so a control without keys can still be set to nothing. A finger that drifted off an end still means
   that end.
@@ -459,7 +466,9 @@ filled column is one calm shape, which is what a glass of ink is best at.
   start: a lamp at 3 % is on and shows one step. A slider whose maker draws neither its fill nor its knob (a lamp
   that is off keeps its last level under parts that are not shown) is an empty level.
 - **A key takes one step**, to the next whole step that way and never past an end. From between two steps (Home
-  Assistant says 71 %) up goes to 80 and down to 70, not past it to 60. The last step down is nothing. A key steps
+  Assistant says 71 %) up goes to 80 and down to 70, not past it to 60. A value within 0.8 % of the range from a step stands on that
+  step: a lamp has 256 levels, so 90 % goes out as 230 and comes back as 90.2 %, and a step down from there was 90 %
+  again (seen on the Sticky, 2026-12-03). The last step down is nothing. A key steps
   from the value the finger found, however long it is held.
 - **What listeners hear.** The level's own values, never one between two steps, and never the same one twice. A value
   the firmware sets, from Home Assistant, shows as it is.

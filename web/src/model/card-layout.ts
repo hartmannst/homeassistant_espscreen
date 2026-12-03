@@ -16,7 +16,7 @@ import glyphs from "./icon-glyphs.json";
 import ink from "./icon-ink.json";
 import { textPx } from "./text-fit";
 import { presetPanel, presetSizes } from "./light-presets";
-import { cardContent, cardHeight, frameOf, labelWeight, lineOf, touchMin, uiScale, type Shape } from "./ui-scale";
+import { cardContent, cardHeight, frameOf, labelWeight, lineOf, touchMin, uiScale, type Shape, restContent } from "./ui-scale";
 
 /** The look's faces and a card's frame on this glass: the board's own sizes, or for a shape stored without them (a
  * preview screen of an older app) the look's, scaled to its density. */
@@ -25,7 +25,7 @@ export function cardLook(shape: Shape) {
   const face = (name: keyof NonNullable<Shape["fonts"]>, standard: number, compact: number) => fonts[name] ?? Math.max(8, px(large ? standard : compact));
   return { large, radius: frame.radius, pad: frame.tile_pad, circle: frame.circle, labelWeight: labelWeight(shape),
     label: face("label", 18, 11), sublabel: face("sublabel", 16, 11), sublabelBig: face("sublabel_big", 21, 14), headline: face("headline", 27, 18),
-    watch: face("watch_value", 38, 22), setpoint: face("setpoint", 64, 40), icon: face("icon", 42, 28), iconMini: face("icon_mini", 26, 18),
+    watch: face("watch_value", 38, 22), setpoint: face("setpoint", 64, 40), largeTitle: fonts.large_title ?? 0, icon: face("icon", 42, 28), iconMini: face("icon_mini", 26, 18),
     // The bits a pixel of its icon fonts (boards.json icon_bpp, FONT_ICON_BPP), which ESPHome builds a glyph's box by;
     // a shape stored without it has none, and its icons take the estimate (inkBox).
     iconBpp: shape.icon_bpp };
@@ -181,6 +181,15 @@ export function panelMetrics(shape: Shape) {
   return large
     ? { keyW: px(60), keyH: px(46), radius: px(14), gap: px(8), sliderH: px(44), toggleW: px(76), toggleH: px(40), runPad: px(22), textGap: px(8) }
     : { keyW: px(40), keyH: px(34), radius: px(9), gap: px(4), sliderH: px(30), toggleW: px(48), toggleH: px(26), runPad: px(14), textGap: px(6) };
+}
+
+/** Whether a wide card of one row has room for its control beside the icon and some name (runtime_tiles with_panel): the
+ * control's own width for a switch and a run key, the room it fills for the others. The densest grids of a small glass
+ * have not, and the screen draws the card without it. */
+export function panelFits(shape: Shape, across: number, columns: number, control: string, start = 0) {
+  const { large, px } = uiScale(shape), m = panelMetrics(shape);
+  const need = control === "toggle" ? m.toggleW : control === "run" ? Math.trunc((m.keyW * 3) / 2) : restContent(shape, across, columns, start);
+  return cardContent(shape, across, columns, start) >= need + m.textGap + px(large ? 54 : 36) + px(60);
 }
 
 export type PanelKind = "toggle" | "keys" | "setpoint" | "slider" | "volume" | "run" | "mode" | "presets";
