@@ -38,6 +38,8 @@
 
 - **An emoji is an icon in the Preview too.** The cake in front of a birthday showed as an empty box in the Preview and on the overview, while the screen showed the icon.
 
+- **The Waveshare ESP32-S3-Touch-LCD-2.8 no longer keeps a shadow of a page.** A page that stood for a long time stayed faintly visible on the other pages, also after a restart. The panel is now started as the display chip it has, with the voltages meant for it. A shadow that is already there fades by itself.
+
 ## 0.4.112 (firmware 0.71.0)
 
 - **A screen with a speaker no longer restarts when a sound starts.** A screen with a speaker could restart as a sound started to play, more often the more sounds it played: a tap sound, a ring, a chime, an alert's sound or a live camera's sound. On a Guition 7-inch with the tap sound and a camera with sound it came after 20 to 30 taps. ESPHome's speaker prepares its buffer as it starts, and the screen handed it the first piece of a sound at that very moment. The screen now waits until the speaker runs, a few hundredths of a second, before it hands it a sound.
