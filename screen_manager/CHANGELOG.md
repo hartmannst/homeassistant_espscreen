@@ -1,5 +1,7 @@
 ## Unreleased
 
+- **A new top bar on a tile's card.** The back key, the name and the keys at the right now stand in one rounded bar across the screen, each key as high as the bar. On a screen of 8 inches and more the keys are 11 mm instead of 9, so they are easier to tap. What a card says about its state, such as "Eco · Now 48.5°", stands under the name in that bar. A media player's bar takes the colour of its cover, a camera's and a doorbell's stay dark, and on e-paper the bar has a rim. A screen update brings it.
+
 - **The ESP32-S3-BOX-3 gets its speaker and microphones.** Plugins that need a speaker, a microphone or a media player, such as a voice assistant, now fit it, and Microphone gain and Automatic gain appear under Extras. The speaker and the microphones work at the same time, on two of the chip's I2S ports. Its mute key turns the Microphone switch off while it is pressed in, and on again when it is let go. There is no echo cancelling yet. Screens get it after their update.
 
 - **A plugin that needs PSRAM fits every board that has it.** The Plugins page asked whether a board draws camera pictures instead of whether it has PSRAM, so on boards with PSRAM but without camera pictures, such as the Waveshare 2.8 and 3.5 and the Freenove FNK0104S, a plugin like the voice assistant said "Needs PSRAM". It now goes by the board's PSRAM.
