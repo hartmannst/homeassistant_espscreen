@@ -8,6 +8,12 @@
 
 - **A new board, experimental: the Espressif ESP32-S3-BOX-3**, a 2.4-inch ESP32-S3 board with 320 x 240 glass, GT911 touch, a dimmable backlight and 16 MB PSRAM, as a screen only. Choose it under New screen, as Espressif.
 
+- **Larger keys on a large screen.** On a screen of 8 inches and more, the keys on a tile grow with the tile: the - and + of a thermostat, a water heater or a number, a lamp's and a blind's slider, a player's keys and volume, a thermostat's modes. A tile one row high gets keys of about 9 mm instead of 7, a larger tile up to 12 mm. The editor shows them the same. Smaller screens keep their keys as they are. A screen update brings it.
+
+- **A tick on a to-do list shows at once on an e-paper screen.** On an e-paper screen a tick often showed a few seconds late, or only with the next tap, and on every screen an item ticked within half a second of the one before was ignored. Each item now takes its own taps. The screen now waits for a tap's answer to be drawn before it prints. A tick on the list's full screen redraws only its row and the count, where it redrew the whole screen, which the panel printed as a whole refresh with a flash. And a ticked item keeps its place for eight seconds before the list closes up, which is then printed at once, so the next tap lands on the row you see, and an item you ticked no longer jumps back for a few seconds while you keep ticking others. A screen updated to the new firmware is needed.
+
+- **A water heater's modes stand on the tile in the editor.** On a double-width water heater or thermostat tile with a key per mode, the editor drew the keys on a band of its own colour with a border (a dark band in the dark editor). They now stand on the tile, as on the screen.
+
 - **A press lights what you press.** Pressing an item on a to-do tile, a booking key on a calendar tile or a circle of the energy tile lit up the whole tile. Now only that part lights, as the keys of a thermostat tile do. A plugin's keys can do the same (plugin API 0.31).
 
 - **A rolling text no longer twitches at a press.** A long name or title that rolls by jumped a little for a moment when its tile was pressed.
