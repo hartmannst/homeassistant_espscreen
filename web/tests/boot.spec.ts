@@ -18,8 +18,8 @@ function deepStack() {
 }
 function listeners() {
   const count = new Map<string, number>();
-  const src = `${join(__dirname, "..", "src")}/`;
-  const fromSrc = () => deepStack().split("\n")
+  const src = `${join(__dirname, "..", "src").replaceAll("\\", "/")}/`;
+  const fromSrc = () => deepStack().split("\n").map((line) => line.replaceAll("\\", "/"))
     .find((line) => (line.includes(src) || line.includes("/node_modules/")) && !/node_modules\/(@vitest|tinyspy|vitest|@vueuse|@vue|vue)\//.test(line))?.includes(src);
   for (const [target, label] of [[window, "window"], [document, "document"]] as const) {
     const add = target.addEventListener.bind(target), remove = target.removeEventListener.bind(target);
