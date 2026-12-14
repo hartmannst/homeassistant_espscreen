@@ -86,7 +86,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -162,6 +161,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -232,7 +239,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -271,6 +277,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -336,7 +360,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -375,6 +398,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -451,13 +492,13 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 167,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [
    "speaker",
    "microphone",
    "media_player"
   ],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -474,7 +515,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -490,7 +530,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -525,6 +570,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -590,7 +643,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -646,6 +698,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -706,7 +766,9 @@
   "dimmable": true,
   "dpi": 170,
   "esphome": "2026.11.1",
-  "features": [],
+  "features": [
+   "sd_card"
+  ],
   "firmware": "0.77.0",
   "fonts": {
    "headline": 27,
@@ -724,7 +786,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -800,6 +861,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -865,7 +934,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -904,6 +972,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -1020,7 +1106,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -1096,6 +1181,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -1208,7 +1301,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -1284,6 +1376,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -1359,7 +1459,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -1435,6 +1534,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -1546,7 +1653,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -1622,6 +1728,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -1734,7 +1848,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -1810,6 +1923,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -1922,7 +2043,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -1998,6 +2118,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -2110,7 +2238,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -2186,6 +2313,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -2261,7 +2396,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -2337,6 +2471,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -2450,7 +2592,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -2526,6 +2667,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -2605,7 +2754,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -2681,6 +2829,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -2762,7 +2918,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -2838,6 +2993,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -2912,7 +3075,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.77.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -2929,7 +3092,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -3005,6 +3167,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -3081,7 +3251,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -3157,6 +3326,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -3272,7 +3449,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -3348,6 +3524,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -3460,7 +3644,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -3536,6 +3719,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -3648,7 +3839,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -3724,6 +3914,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -3770,9 +3968,9 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 143,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -3789,7 +3987,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -3805,7 +4002,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -3840,6 +4042,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -3905,7 +4115,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -3961,6 +4170,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -4041,7 +4258,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4117,6 +4333,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -4192,7 +4416,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4268,6 +4491,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -4343,7 +4574,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4419,6 +4649,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -4494,7 +4732,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4570,6 +4807,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -4645,7 +4890,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4721,6 +4965,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -4797,7 +5049,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -4873,6 +5124,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -4949,7 +5208,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -5025,6 +5283,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -5141,7 +5407,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -5217,6 +5482,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -5329,7 +5602,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -5405,6 +5677,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -5517,7 +5797,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -5593,6 +5872,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -5668,7 +5955,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -5744,6 +6030,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -5853,7 +6147,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -5929,6 +6222,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -5999,7 +6300,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -6038,6 +6338,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -6103,7 +6421,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -6142,6 +6459,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -6218,13 +6553,13 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 167,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [
    "speaker",
    "microphone",
    "media_player"
   ],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -6241,7 +6576,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -6257,7 +6591,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -6292,6 +6631,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -6357,7 +6704,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -6413,6 +6759,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -6473,7 +6827,9 @@
   "dimmable": true,
   "dpi": 170,
   "esphome": "2026.11.1",
-  "features": [],
+  "features": [
+   "sd_card"
+  ],
   "firmware": "0.77.0",
   "fonts": {
    "headline": 27,
@@ -6491,7 +6847,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -6567,6 +6922,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -6632,7 +6995,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -6671,6 +7033,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -6787,7 +7167,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -6863,6 +7242,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -6975,7 +7362,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -7051,6 +7437,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -7126,7 +7520,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -7202,6 +7595,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -7313,7 +7714,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -7389,6 +7789,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -7501,7 +7909,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -7577,6 +7984,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -7689,7 +8104,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -7765,6 +8179,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -7877,7 +8299,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -7953,6 +8374,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -8028,7 +8457,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -8104,6 +8532,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -8213,7 +8649,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -8289,6 +8724,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -8359,7 +8802,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -8398,6 +8840,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -8463,7 +8923,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -8502,6 +8961,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -8578,13 +9055,13 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 167,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [
    "speaker",
    "microphone",
    "media_player"
   ],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -8601,7 +9078,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -8617,7 +9093,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -8652,6 +9133,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -8717,7 +9206,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -8773,6 +9261,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -8833,7 +9329,9 @@
   "dimmable": true,
   "dpi": 170,
   "esphome": "2026.11.1",
-  "features": [],
+  "features": [
+   "sd_card"
+  ],
   "firmware": "0.77.0",
   "fonts": {
    "headline": 27,
@@ -8851,7 +9349,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -8927,6 +9424,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -8992,7 +9497,6 @@
   "hotspot": false,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 6,
   "max_pages": 8,
@@ -9031,6 +9535,24 @@
    }
   },
   "own_icons": false,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "clock_faces",
+   "clock_library",
+   "cover_window",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "light_presets",
+   "saver_menu",
+   "sections",
+   "text_card",
+   "text_edit",
+   "todo_card",
+   "vacuum_card",
+   "vacuum_tile"
+  ],
   "psram": false,
   "rows": 3,
   "section": {
@@ -9147,7 +9669,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -9223,6 +9744,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -9335,7 +9864,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -9411,6 +9939,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -9486,7 +10022,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -9562,6 +10097,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -9673,7 +10216,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -9749,6 +10291,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -9861,7 +10411,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -9937,6 +10486,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -10049,7 +10606,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -10125,6 +10681,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -10237,7 +10801,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -10313,6 +10876,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -10388,7 +10959,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -10464,6 +11034,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -10577,7 +11155,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -10653,6 +11230,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -10732,7 +11317,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -10808,6 +11392,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -10889,7 +11481,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -10965,6 +11556,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -11039,7 +11638,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.77.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -11056,7 +11655,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -11132,6 +11730,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -11208,7 +11814,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -11284,6 +11889,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -11399,7 +12012,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -11475,6 +12087,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -11587,7 +12207,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -11663,6 +12282,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -11775,7 +12402,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -11851,6 +12477,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -11897,9 +12531,9 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 143,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -11916,7 +12550,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -11932,7 +12565,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -11967,6 +12605,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12032,7 +12678,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12088,6 +12733,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -12168,7 +12821,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12244,6 +12896,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12319,7 +12979,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12395,6 +13054,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12470,7 +13137,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12546,6 +13212,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12621,7 +13295,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12697,6 +13370,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12772,7 +13453,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -12848,6 +13528,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -12924,7 +13612,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -13000,6 +13687,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -13076,7 +13771,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -13152,6 +13846,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -13268,7 +13970,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -13344,6 +14045,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -13456,7 +14165,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -13532,6 +14240,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -13644,7 +14360,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -13720,6 +14435,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -13795,7 +14518,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -13871,6 +14593,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -13984,7 +14714,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -14060,6 +14789,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -14139,7 +14876,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -14215,6 +14951,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -14296,7 +15040,6 @@
   "hotspot": true,
   "icon_bpp": 1,
   "inks": 2,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -14372,6 +15115,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -14446,7 +15197,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.77.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -14463,7 +15214,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -14539,6 +15289,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -14615,7 +15373,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -14691,6 +15448,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -14806,7 +15571,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -14882,6 +15646,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -14994,7 +15766,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -15070,6 +15841,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -15182,7 +15961,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -15258,6 +16036,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 5,
   "section": {
@@ -15304,9 +16090,9 @@
   "columns": 2,
   "dimmable": true,
   "dpi": 143,
-  "esphome": "2026.9.0",
+  "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.71.0",
+  "firmware": "0.77.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -15323,7 +16109,6 @@
   "hotspot": true,
   "icon_bpp": 2,
   "inks": 0,
-  "label_weight": 500,
   "look": "compact",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -15339,7 +16124,12 @@
    "light_presets",
    "todo",
    "text_edit",
-   "sections"
+   "sections",
+   "energy_history",
+   "calendar_grid",
+   "energy_flow",
+   "cover_window",
+   "saver_menu"
   ],
   "orientations": {
    "landscape": {
@@ -15374,6 +16164,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -15439,7 +16237,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -15495,6 +16292,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
@@ -15575,7 +16380,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -15651,6 +16455,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -15726,7 +16538,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -15802,6 +16613,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -15877,7 +16696,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -15953,6 +16771,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -16028,7 +16854,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -16104,6 +16929,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -16179,7 +17012,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -16255,6 +17087,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -16331,7 +17171,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -16407,6 +17246,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -16483,7 +17330,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -16559,6 +17405,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -16675,7 +17529,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -16751,6 +17604,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 3,
   "section": {
@@ -16863,7 +17724,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -16939,6 +17799,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -17051,7 +17919,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 16,
@@ -17127,6 +17994,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 4,
   "section": {
@@ -17202,7 +18077,6 @@
   "hotspot": true,
   "icon_bpp": 4,
   "inks": 0,
-  "label_weight": 700,
   "look": "standard",
   "max_bar_items": 12,
   "max_pages": 24,
@@ -17278,6 +18152,14 @@
    }
   },
   "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
   "psram": true,
   "rows": 2,
   "section": {
