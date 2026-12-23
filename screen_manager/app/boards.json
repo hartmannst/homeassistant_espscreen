@@ -3207,7 +3207,8 @@
    "order": 24,
    "recommended": true,
    "settings": [
-    "volume"
+    "volume",
+    "tap_sound"
    ],
    "status": "stable",
    "steps": [
@@ -3227,7 +3228,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.78.0",
+  "firmware": "0.78.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -12176,7 +12177,8 @@
    "order": 24,
    "recommended": true,
    "settings": [
-    "volume"
+    "volume",
+    "tap_sound"
    ],
    "status": "stable",
    "steps": [
@@ -12196,7 +12198,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.78.0",
+  "firmware": "0.78.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -15897,7 +15899,8 @@
    "order": 24,
    "recommended": true,
    "settings": [
-    "volume"
+    "volume",
+    "tap_sound"
    ],
    "status": "stable",
    "steps": [
@@ -15917,7 +15920,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.78.0",
+  "firmware": "0.78.1",
   "fonts": {
    "headline": 27,
    "icon": 42,
