@@ -1,3 +1,6 @@
+## Unreleased
+- **A screen also builds with ESPHome 2026.12.** Whoever builds a screen in their own ESPHome Device Builder can move it to 2026.12; before, the build stopped and asked for 2026.11. Tessera itself keeps building with its own ESPHome 2026.11.1. ESPHome 2026.12 keeps small settings on the screen in a new form, so going back to 2026.11 afterwards resets them.
+
 ## 0.4.126 (firmware 0.78.1 for sensecapd1)
 - **The SenseCAP Indicator ticks under your finger.** Its buzzer now gives a short tick the moment you press a tile, a key or a slider, and a softer one at every step as you drag. The ticks were made and chosen by ear for this buzzer, and follow the screen's Volume. Rather have it quiet? Turn off Tap sound in the screen's settings, under Extras, on the screen, in the app or in Home Assistant. Press Update on your SenseCAP to get it. The buzzer's own firmware stays as it is; a SenseCAP whose buzzer was never set up stays silent until you do that step.
 - **The plugin Tap sound is not needed on a SenseCAP Indicator any more.** There it was next to silent, since its tick lies outside what a buzzer can play. If your SenseCAP has it, its next update leaves it out and the screen ticks by itself.
