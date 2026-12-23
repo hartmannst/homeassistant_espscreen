@@ -14,9 +14,11 @@
 # checkout/esp32s3box3.yaml (a build on this computer) and packages/esp32s3box3.yaml (the package a screen builds from
 # over GitHub).
 packages:
-  build: !include ../hardware/esp-idf.yaml
+  chip: !include ../hardware/esp32s3.yaml
+  touch_panel: !include ../hardware/parts/gt911.yaml
   # Every size of the compact look, scaled to DISPLAY_DPI below: the standard look leaves one tile on glass this small.
   look: !include ../looks/compact.yaml
+  large_icons: !include ../features/large-icons.yaml
   touch: !include ../features/capacitive-touch.yaml
   backlight: !include ../features/backlight.yaml
   # No features/camera.yaml yet, though the PSRAM would hold the pictures: lying down, the alert card on 320 x 240 has no
@@ -61,14 +63,7 @@ substitutions:
 # ESPHome's esp32s3box board: an ESP32-S3 with 16 MB flash.
 esp32:
   board: esp32s3box
-  variant: esp32s3
   flash_size: 16MB
-  cpu_frequency: 240MHz
-
-# ESPHome's S3BOX model requires PSRAM.
-psram:
-  mode: octal
-  speed: 80MHz
 
 # The panel's bus: write only, clock on GPIO7 and data on GPIO6.
 spi:
@@ -92,7 +87,7 @@ output:
     min_power: 0.01
     zero_means_zero: true
 
-# ESPHome's gt911 platform, with the touch panel's interrupt on GPIO3 (a strapping pin of the ESP32-S3, wired to the
+# The GT911 (parts/gt911.yaml), with the touch panel's interrupt on GPIO3 (a strapping pin of the ESP32-S3, wired to the
 # touch panel on this board), read every 20 ms as on the other boards (a finger that moves between reads is what LVGL
 # counts as a swipe). The touch panel's reset is the display's (GPIO48), so it has none of its own here.
 #
@@ -102,15 +97,11 @@ output:
 # over USB, 2026-11-01). At 500 it finds its address after the last reset (the driver tries both), and before LVGL
 # (PROCESSOR, 400), which takes its touches.
 touchscreen:
-  - platform: gt911
-    id: ts_touch
+  - id: !extend ts_touch
     setup_priority: 500
-    i2c_id: touch_bus
-    display: my_display
     interrupt_pin:
       number: GPIO3
       ignore_strapping_warning: true
-    update_interval: 20ms
     # The GT911 reports pixels lying down, 320 x 240, the way the panel is drawn (the BSP neither swaps nor mirrors
     # it). Without this range ESPHome reads it from the chip's own configuration.
     calibration:

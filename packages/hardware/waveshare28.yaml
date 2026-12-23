@@ -3,7 +3,7 @@
 # The pins are those of Waveshare's V1 demo (ESP32-S3-Touch-LCD-2.8-Demo, ESP-IDF and Arduino). The display and touch
 # settings are those of an ESPHome configuration that runs on a V1 board (docs/WAVESHARE28.md).
 packages:
-  build: !include esp-idf.yaml
+  chip: !include esp32s3.yaml
 
 esphome:
   # ESPHome's cst328 touch platform came with 2026.9.0, after the packages' own min_version (2026.6.2,
@@ -11,15 +11,7 @@ esphome:
   min_version: 2026.9.0
 
 esp32:
-  board: esp32-s3-devkitc-1
-  variant: esp32s3
   flash_size: 16MB
-  cpu_frequency: 240MHz
-
-# The ESP32-S3R8's 8 MB of octal PSRAM.
-psram:
-  mode: octal
-  speed: 80MHz
 
 # The panel's bus: write only, clock on GPIO40 and data on GPIO45 (a strapping pin of the ESP32-S3, wired to the panel
 # on this board). Waveshare wires MISO to GPIO46; the write-only display does not read it.

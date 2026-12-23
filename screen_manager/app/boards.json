@@ -5,20 +5,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -68,7 +72,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 19,
    "icon": 29,
@@ -95,7 +99,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -106,6 +112,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -164,6 +172,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -222,7 +232,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -280,12 +290,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -293,7 +306,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -343,7 +359,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -401,12 +417,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -414,7 +433,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -444,20 +466,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -498,7 +524,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -524,7 +550,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -535,6 +563,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -573,6 +603,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -626,7 +658,7 @@
   "dpi": 144,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 23,
    "icon": 36,
@@ -652,7 +684,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -663,6 +697,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -701,6 +737,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -769,7 +807,7 @@
   "features": [
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -795,7 +833,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -806,6 +846,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -864,6 +906,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -917,7 +961,7 @@
   "dpi": 146,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 29,
@@ -975,12 +1019,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -988,7 +1035,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -1018,20 +1068,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -1088,7 +1142,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -1115,7 +1169,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -1126,6 +1182,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -1184,6 +1242,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -1217,20 +1277,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -1283,7 +1347,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -1310,7 +1374,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -1321,6 +1387,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -1379,6 +1447,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -1442,7 +1512,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -1468,7 +1538,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -1479,6 +1551,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -1537,6 +1611,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -1570,20 +1646,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -1636,7 +1716,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -1662,7 +1742,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -1673,6 +1755,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -1731,6 +1815,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -1764,20 +1850,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -1830,7 +1920,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -1857,7 +1947,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -1868,6 +1960,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -1926,6 +2020,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -1959,20 +2055,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -2025,7 +2125,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -2052,7 +2152,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2063,6 +2165,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2121,6 +2225,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -2154,20 +2260,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -2220,7 +2330,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -2247,7 +2357,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2258,6 +2370,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2316,6 +2430,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -2379,7 +2495,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -2405,7 +2521,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2416,6 +2534,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2474,6 +2594,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -2507,20 +2629,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -2574,7 +2700,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 47,
@@ -2601,7 +2727,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2612,6 +2740,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2670,6 +2800,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -2736,7 +2868,7 @@
   "dpi": 124,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 20,
    "icon": 31,
@@ -2763,7 +2895,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2774,6 +2908,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2832,10 +2968,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 4,
@@ -2899,7 +3041,7 @@
   "dpi": 235,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 37,
    "icon": 58,
@@ -2927,7 +3069,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -2938,6 +3082,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -2996,10 +3142,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 2,
@@ -3075,7 +3227,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.1",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -3101,7 +3253,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -3112,6 +3266,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -3170,6 +3326,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -3233,7 +3391,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -3260,7 +3418,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -3271,6 +3431,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -3329,6 +3491,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -3362,20 +3526,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -3432,7 +3600,7 @@
    "camera_sensor",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -3458,7 +3626,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -3469,6 +3639,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -3527,6 +3699,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -3560,20 +3734,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -3626,7 +3804,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -3653,7 +3831,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -3664,6 +3844,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -3722,6 +3904,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -3755,20 +3939,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -3821,7 +4009,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -3848,7 +4036,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -3859,6 +4049,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -3917,6 +4109,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -3970,7 +4164,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -3996,7 +4190,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4007,6 +4203,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4045,6 +4243,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4098,7 +4298,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -4124,7 +4324,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4135,6 +4337,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4173,6 +4377,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4241,7 +4447,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -4267,7 +4473,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4278,6 +4486,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4336,6 +4546,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4399,7 +4611,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -4425,7 +4637,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4436,6 +4650,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4494,6 +4710,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4557,7 +4775,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -4583,7 +4801,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4594,6 +4814,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4652,6 +4874,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4715,7 +4939,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -4741,7 +4965,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4752,6 +4978,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4810,6 +5038,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -4873,7 +5103,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -4899,7 +5129,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -4910,6 +5142,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -4968,6 +5202,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5031,7 +5267,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -5058,7 +5294,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5069,6 +5307,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -5127,6 +5367,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5190,7 +5432,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -5217,7 +5459,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5228,6 +5472,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -5286,6 +5532,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5319,20 +5567,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -5390,7 +5642,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 40,
    "icon": 63,
@@ -5416,7 +5668,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5427,6 +5681,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -5485,6 +5741,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5518,20 +5776,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -5584,7 +5846,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 33,
    "icon": 52,
@@ -5611,7 +5873,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5622,6 +5886,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -5680,6 +5946,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5713,20 +5981,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -5779,7 +6051,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -5806,7 +6078,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5817,6 +6091,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -5875,6 +6151,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -5938,7 +6216,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -5964,7 +6242,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -5975,6 +6255,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -6033,6 +6315,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -6066,20 +6350,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -6129,7 +6417,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 19,
    "icon": 29,
@@ -6156,7 +6444,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -6167,6 +6457,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -6225,6 +6517,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -6283,7 +6577,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -6341,12 +6635,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -6354,7 +6651,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -6404,7 +6704,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -6462,12 +6762,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -6475,7 +6778,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -6505,20 +6811,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -6559,7 +6869,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -6585,7 +6895,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -6596,6 +6908,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -6634,6 +6948,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -6687,7 +7003,7 @@
   "dpi": 144,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 23,
    "icon": 36,
@@ -6713,7 +7029,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -6724,6 +7042,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -6762,6 +7082,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -6830,7 +7152,7 @@
   "features": [
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -6856,7 +7178,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -6867,6 +7191,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -6925,6 +7251,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -6978,7 +7306,7 @@
   "dpi": 146,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 29,
@@ -7036,12 +7364,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -7049,7 +7380,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -7079,20 +7413,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -7149,7 +7487,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -7176,7 +7514,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -7187,6 +7527,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -7245,6 +7587,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -7278,20 +7622,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -7344,7 +7692,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -7371,7 +7719,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -7382,6 +7732,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -7440,6 +7792,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -7503,7 +7857,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -7529,7 +7883,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -7540,6 +7896,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -7598,6 +7956,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -7631,20 +7991,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -7697,7 +8061,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -7723,7 +8087,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -7734,6 +8100,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -7792,6 +8160,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -7825,20 +8195,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -7891,7 +8265,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -7918,7 +8292,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -7929,6 +8305,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -7987,6 +8365,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -8020,20 +8400,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -8086,7 +8470,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -8113,7 +8497,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -8124,6 +8510,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -8182,6 +8570,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -8215,20 +8605,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -8281,7 +8675,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -8308,7 +8702,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -8319,6 +8715,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -8377,6 +8775,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -8440,7 +8840,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -8466,7 +8866,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -8477,6 +8879,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -8535,6 +8939,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -8568,20 +8974,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -8631,7 +9041,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 19,
    "icon": 29,
@@ -8658,7 +9068,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -8669,6 +9081,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -8727,6 +9141,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -8785,7 +9201,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -8843,12 +9259,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -8856,7 +9275,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -8906,7 +9328,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -8964,12 +9386,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -8977,7 +9402,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -9007,20 +9435,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -9061,7 +9493,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -9087,7 +9519,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -9098,6 +9532,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -9136,6 +9572,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -9189,7 +9627,7 @@
   "dpi": 144,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 23,
    "icon": 36,
@@ -9215,7 +9653,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -9226,6 +9666,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -9264,6 +9706,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -9332,7 +9776,7 @@
   "features": [
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -9358,7 +9802,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -9369,6 +9815,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -9427,6 +9875,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -9480,7 +9930,7 @@
   "dpi": 146,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 29,
@@ -9538,12 +9988,15 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "clock_faces",
    "clock_library",
    "cover_window",
    "doorbell",
    "energy_history",
    "group_covers",
+   "light_glow",
    "light_presets",
    "saver_menu",
    "sections",
@@ -9551,7 +10004,10 @@
    "text_edit",
    "todo_card",
    "vacuum_card",
-   "vacuum_tile"
+   "vacuum_floor",
+   "vacuum_live",
+   "vacuum_tile",
+   "weather_sky"
   ],
   "psram": false,
   "rows": 3,
@@ -9581,20 +10037,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -9651,7 +10111,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -9678,7 +10138,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -9689,6 +10151,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -9747,6 +10211,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -9780,20 +10246,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -9846,7 +10316,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -9873,7 +10343,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -9884,6 +10356,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -9942,6 +10416,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10005,7 +10481,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -10031,7 +10507,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10042,6 +10520,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -10100,6 +10580,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10133,20 +10615,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -10199,7 +10685,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -10225,7 +10711,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10236,6 +10724,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -10294,6 +10784,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10327,20 +10819,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -10393,7 +10889,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -10420,7 +10916,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10431,6 +10929,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -10489,6 +10989,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10522,20 +11024,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -10588,7 +11094,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -10615,7 +11121,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10626,6 +11134,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -10684,6 +11194,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10717,20 +11229,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -10783,7 +11299,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -10810,7 +11326,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10821,6 +11339,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -10879,6 +11399,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -10942,7 +11464,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -10968,7 +11490,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -10979,6 +11503,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11037,6 +11563,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -11070,20 +11598,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -11137,7 +11669,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 47,
@@ -11164,7 +11696,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -11175,6 +11709,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11233,6 +11769,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -11299,7 +11837,7 @@
   "dpi": 124,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 20,
    "icon": 31,
@@ -11326,7 +11864,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -11337,6 +11877,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11395,10 +11937,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 4,
@@ -11462,7 +12010,7 @@
   "dpi": 235,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 37,
    "icon": 58,
@@ -11490,7 +12038,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -11501,6 +12051,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11559,10 +12111,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 2,
@@ -11638,7 +12196,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.1",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -11664,7 +12222,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -11675,6 +12235,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11733,6 +12295,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -11796,7 +12360,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -11823,7 +12387,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -11834,6 +12400,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -11892,6 +12460,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -11925,20 +12495,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -11995,7 +12569,7 @@
    "camera_sensor",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -12021,7 +12595,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12032,6 +12608,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12090,6 +12668,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12123,20 +12703,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -12189,7 +12773,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -12216,7 +12800,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12227,6 +12813,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12285,6 +12873,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12318,20 +12908,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -12384,7 +12978,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -12411,7 +13005,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12422,6 +13018,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12480,6 +13078,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12533,7 +13133,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -12559,7 +13159,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12570,6 +13172,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12608,6 +13212,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12661,7 +13267,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -12687,7 +13293,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12698,6 +13306,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12736,6 +13346,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12804,7 +13416,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -12830,7 +13442,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12841,6 +13455,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -12899,6 +13515,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -12962,7 +13580,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -12988,7 +13606,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -12999,6 +13619,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13057,6 +13679,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13120,7 +13744,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -13146,7 +13770,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13157,6 +13783,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13215,6 +13843,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13278,7 +13908,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -13304,7 +13934,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13315,6 +13947,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13373,6 +14007,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13436,7 +14072,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -13462,7 +14098,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13473,6 +14111,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13531,6 +14171,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13594,7 +14236,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -13621,7 +14263,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13632,6 +14276,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13690,6 +14336,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13753,7 +14401,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -13780,7 +14428,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13791,6 +14441,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -13849,6 +14501,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -13882,20 +14536,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -13953,7 +14611,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 40,
    "icon": 63,
@@ -13979,7 +14637,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -13990,6 +14650,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14048,6 +14710,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -14081,20 +14745,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -14147,7 +14815,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 33,
    "icon": 52,
@@ -14174,7 +14842,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -14185,6 +14855,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14243,6 +14915,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -14276,20 +14950,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -14342,7 +15020,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -14369,7 +15047,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -14380,6 +15060,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14438,6 +15120,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -14501,7 +15185,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -14527,7 +15211,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -14538,6 +15224,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14596,6 +15284,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -14629,20 +15319,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -14696,7 +15390,7 @@
    "bluetooth",
    "sd_card"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 47,
@@ -14723,7 +15417,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -14734,6 +15430,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14792,6 +15490,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -14858,7 +15558,7 @@
   "dpi": 124,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 20,
    "icon": 31,
@@ -14885,7 +15585,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -14896,6 +15598,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -14954,10 +15658,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 4,
@@ -15021,7 +15731,7 @@
   "dpi": 235,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 37,
    "icon": 58,
@@ -15049,7 +15759,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15060,6 +15772,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -15118,10 +15832,16 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
-   "saver_menu"
+   "light_glow",
+   "saver_menu",
+   "vacuum_floor",
+   "vacuum_live",
+   "weather_sky"
   ],
   "psram": true,
   "rows": 2,
@@ -15197,7 +15917,7 @@
   "features": [
    "speaker"
   ],
-  "firmware": "0.77.1",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -15223,7 +15943,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15234,6 +15956,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -15292,6 +16016,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -15355,7 +16081,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -15382,7 +16108,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15393,6 +16121,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -15451,6 +16181,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -15484,20 +16216,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -15554,7 +16290,7 @@
    "camera_sensor",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 47,
    "icon": 73,
@@ -15580,7 +16316,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15591,6 +16329,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -15649,6 +16389,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -15682,20 +16424,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -15748,7 +16494,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -15775,7 +16521,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15786,6 +16534,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -15844,6 +16594,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -15877,20 +16629,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -15943,7 +16699,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 24,
    "icon": 37,
@@ -15970,7 +16726,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -15981,6 +16739,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16039,6 +16799,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16092,7 +16854,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -16118,7 +16880,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16129,6 +16893,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16167,6 +16933,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16220,7 +16988,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -16246,7 +17014,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16257,6 +17027,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16295,6 +17067,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16363,7 +17137,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -16389,7 +17163,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16400,6 +17176,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16458,6 +17236,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16521,7 +17301,7 @@
   "dpi": 217,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 34,
    "icon": 54,
@@ -16547,7 +17327,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16558,6 +17340,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16616,6 +17400,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16679,7 +17465,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -16705,7 +17491,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16716,6 +17504,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16774,6 +17564,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16837,7 +17629,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -16863,7 +17655,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -16874,6 +17668,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -16932,6 +17728,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -16995,7 +17793,7 @@
   "dpi": 187,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 30,
    "icon": 46,
@@ -17021,7 +17819,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17032,6 +17832,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17090,6 +17892,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -17153,7 +17957,7 @@
   "dpi": 133,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -17180,7 +17984,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17191,6 +17997,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17249,6 +18057,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -17312,7 +18122,7 @@
   "dpi": 170,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -17339,7 +18149,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17350,6 +18162,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17408,6 +18222,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -17441,20 +18257,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -17512,7 +18332,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 40,
    "icon": 63,
@@ -17538,7 +18358,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17549,6 +18371,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17607,6 +18431,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -17640,20 +18466,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -17706,7 +18536,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 33,
    "icon": 52,
@@ -17733,7 +18563,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17744,6 +18576,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17802,6 +18636,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -17835,20 +18671,24 @@
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ],
    "materialdesign_icons_mini": [
     "F036D",
     "F03F5",
     "F03FA",
+    "F0403",
     "F0567",
     "F0568",
     "F05CB",
     "F0A45",
+    "F0E46",
     "F0ED4"
    ]
   },
@@ -17901,7 +18741,7 @@
    "media_player",
    "bluetooth"
   ],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 27,
    "icon": 42,
@@ -17928,7 +18768,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -17939,6 +18781,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -17997,6 +18841,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
@@ -18060,7 +18906,7 @@
   "dpi": 165,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.77.0",
+  "firmware": "0.78.0",
   "fonts": {
    "headline": 26,
    "icon": 41,
@@ -18086,7 +18932,9 @@
    "vacuum_card",
    "cover_groups",
    "clock_faces",
+   "clock_page",
    "doorbell",
+   "camera_controls",
    "call",
    "text_card",
    "light_presets",
@@ -18097,6 +18945,8 @@
    "calendar_grid",
    "energy_flow",
    "cover_window",
+   "scene_tiles",
+   "living_icons",
    "saver_menu"
   ],
   "orientations": {
@@ -18155,6 +19005,8 @@
   "preview_lacks": [
    "call",
    "call_direct",
+   "call_room",
+   "camera_controls",
    "doorbell",
    "energy_history",
    "group_covers",
