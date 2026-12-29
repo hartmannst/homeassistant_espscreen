@@ -524,7 +524,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -4129,7 +4129,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -5765,7 +5765,7 @@
    "inch": 4.3,
    "model": "ESP32-P4-WIFI6-Touch-LCD-4.3",
    "name": "Waveshare",
-   "order": 35,
+   "order": 37,
    "recommended": false,
    "settings": [
     "media_player",
@@ -5895,6 +5895,7 @@
    "group_covers",
    "saver_menu"
   ],
+  "psram": true,
   "rows": 3,
   "section": {
    "band": 49,
@@ -7171,7 +7172,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -9774,7 +9775,7 @@
    "microphone",
    "media_player"
   ],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 21,
    "icon": 33,
@@ -13379,7 +13380,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -15015,7 +15016,7 @@
    "inch": 4.3,
    "model": "ESP32-P4-WIFI6-Touch-LCD-4.3",
    "name": "Waveshare",
-   "order": 35,
+   "order": 37,
    "recommended": false,
    "settings": [
     "media_player",
@@ -15145,6 +15146,7 @@
    "group_covers",
    "saver_menu"
   ],
+  "psram": true,
   "rows": 3,
   "section": {
    "band": 49,
@@ -17423,7 +17425,7 @@
   "dpi": 143,
   "esphome": "2026.11.1",
   "features": [],
-  "firmware": "0.82.0",
+  "firmware": "0.83.0",
   "fonts": {
    "headline": 18,
    "icon": 28,
@@ -19059,7 +19061,7 @@
    "inch": 4.3,
    "model": "ESP32-P4-WIFI6-Touch-LCD-4.3",
    "name": "Waveshare",
-   "order": 35,
+   "order": 37,
    "recommended": false,
    "settings": [
     "media_player",
@@ -19189,6 +19191,7 @@
    "group_covers",
    "saver_menu"
   ],
+  "psram": true,
   "rows": 3,
   "section": {
    "band": 49,
