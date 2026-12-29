@@ -186,7 +186,7 @@ class ScreenView:
         # Whether the board draws pictures (camera tiles, an alert's snapshot, an album cover): the boards with
         # memory for them say so with their camera sizes (boards.json); the firmware that draws them is a
         # separate question the editor asks by version, so an older screen still learns what an update brings.
-        screen['pictures'] = board_of(screen) in picture_question.BOXES
+        screen['pictures'] = bool(picture_question.board_boxes(board_of(screen)))
         # Whether the board has PSRAM (boards.json `psram`): what a plugin that needs it is fitted by in the editor.
         screen['psram'] = bool(SHAPES.get(board_of(screen), {}).get('psram'))
         # Its SD card (docs/STORAGE.md): None where the editor has no Storage tab.
