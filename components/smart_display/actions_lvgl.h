@@ -59,32 +59,9 @@ inline AllowedCheck allowed_check;
 inline std::array<WatchedCall, 4> watched_calls{};
 inline const char *const NO_ANSWER = "no answer";
 inline constexpr std::string_view CUT = "Disconnected";  // ESPHome's own word (APIServer, 2026.12)
-// An action was neither answered nor acted on. That is what Home Assistant does when the screen may not perform actions
-// (the ESPHome integration's option), but a slow script or a device that fails looks the same: so the screen asks first
-// (allowed_check.h). The question clears a notification that never was, which Home Assistant is done with at once.
-inline void tell_unanswered(const std::string &entity) {
-  ESP_LOGW("runtime_action", "Home Assistant neither answered nor acted on %s", entity.c_str());
-  if (!hint_alert || !allowed_check.unanswered(transfer.lease, esphome::millis())) return;  // no card, no question
-  static uint32_t last_id = 0x5D000000u;                                                    // apart from watch_call's
-  const uint32_t id = ++last_id;
-  esphome::api::HomeassistantActionRequest request;
-  request.service = api_text::of("persistent_notification.dismiss");
-  request.data.init(1);
-  esphome::api::HomeassistantServiceMap entry;
-  entry.key = api_text::of("notification_id");
-  entry.value = api_text::of("tessera_may_this_screen_act");
-  request.data.push_back(entry);
-  request.call_id = id;
-  esphome::api::global_api_server->register_action_response_callback(
-      id, [](const esphome::api::ActionResponse &) { allowed_check.answered(); });
-  esphome::api::global_api_server->send_homeassistant_action(request);
-}
-
-// Each tick: the card, once per start, when that question stayed unanswered too. The app shows the fix in the editor.
-inline void tell_not_allowed(uint32_t now) {
-  if (!allowed_check.tell(transfer.lease, fresh(), now)) return;
-  ESP_LOGW("runtime_action", "Home Assistant answers nothing this screen asks: may it perform actions?");
-  if (hint_alert) hint_alert(tr(txt::status_no_answer_title), tr(txt::status_no_answer_text));
+// The connection went while the action waited: ESPHome's word, not an answer of Home Assistant.
+inline bool was_cut(const esphome::api::ActionResponse &answer) {
+  return std::string_view(answer.get_error_message().c_str(), answer.get_error_message().size()) == CUT;
 }
 
 // Keeps the answer's callback with ESPHome's server, by whichever form the server has. From ESPHome 2026.12 it also
@@ -102,6 +79,38 @@ inline void keep_answer(Server *server, uint32_t id, Callback callback, long) {
   server->register_action_response_callback(id, std::move(callback));
 }
 
+// An action was neither answered nor acted on. That is what Home Assistant does when the screen may not perform actions
+// (the ESPHome integration's option), but a slow script or a device that fails looks the same: so the screen asks first
+// (allowed_check.h). The question clears a notification that never was, which Home Assistant is done with at once.
+inline void tell_unanswered(const std::string &entity) {
+  ESP_LOGW("runtime_action", "Home Assistant neither answered nor acted on %s", entity.c_str());
+  if (!hint_alert || !allowed_check.unanswered(transfer.lease, esphome::millis())) return;  // no card, no question
+  static uint32_t last_id = 0x5D000000u;                                                    // apart from watch_call's
+  const uint32_t id = ++last_id;
+  esphome::api::HomeassistantActionRequest request;
+  request.service = api_text::of("persistent_notification.dismiss");
+  request.data.init(1);
+  esphome::api::HomeassistantServiceMap entry;
+  entry.key = api_text::of("notification_id");
+  entry.value = api_text::of("tessera_may_this_screen_act");
+  request.data.push_back(entry);
+  request.call_id = id;
+  keep_answer(
+      esphome::api::global_api_server, id,
+      [](const esphome::api::ActionResponse &answer) {
+        if (!was_cut(answer)) allowed_check.answered();
+      },
+      0);
+  esphome::api::global_api_server->send_homeassistant_action(request);
+}
+
+// Each tick: the card, once per start, when that question stayed unanswered too. The app shows the fix in the editor.
+inline void tell_not_allowed(uint32_t now) {
+  if (!allowed_check.tell(transfer.lease, fresh(), now)) return;
+  ESP_LOGW("runtime_action", "Home Assistant answers nothing this screen asks: may it perform actions?");
+  if (hint_alert) hint_alert(tr(txt::status_no_answer_title), tr(txt::status_no_answer_text));
+}
+
 // Returns whether Home Assistant will answer this one (a free place among the four).
 inline bool watch_call(esphome::api::HomeassistantActionRequest &request, const std::string &entity) {
   static uint32_t last_id = 0x5C000000u;  // apart from ESPHome's own counter for YAML actions, which starts at 1
@@ -116,13 +125,13 @@ inline bool watch_call(esphome::api::HomeassistantActionRequest &request, const 
       [id, entity, session, revision](const esphome::api::ActionResponse &answer) {
         for (auto &c : watched_calls)
           if (c.id == id) c = {};
-        if (answer.get_error_message().c_str() != NO_ANSWER) allowed_check.answered();
+        const bool cut = was_cut(answer);
+        if (!cut && answer.get_error_message().c_str() != NO_ANSWER) allowed_check.answered();
         if (!transfer.active || transfer.lease != session || transfer.revision != revision) return;
         // No answer and no new state in ten seconds: the tile that waits for it says so. A wish keeps its own time
         // (wish_run).
         // The same when the connection went while it waited, which ESPHome says by itself from 2026.12: nobody refused
         // anything, and it says nothing about what this screen may do.
-        const bool cut = std::string_view(answer.get_error_message().c_str(), answer.get_error_message().size()) == CUT;
         if (cut || answer.get_error_message().c_str() == NO_ANSWER) {
           bool silent = false;
           const uint32_t now = esphome::millis();
