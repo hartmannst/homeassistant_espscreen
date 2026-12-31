@@ -1,12 +1,12 @@
 {
  "firmware": {
   "full": {
-   "binary": "assets/firmware_preview-BhVy0aJb.bin",
-   "script": "assets/firmware_preview-script-Br58Y489.bin"
+   "binary": "assets/firmware_preview-BPUIyY0O.bin",
+   "script": "assets/firmware_preview-script-BmTvdE1q.bin"
   },
   "lite": {
-   "binary": "assets/firmware_preview_lite-DflrJFtM.bin",
-   "script": "assets/firmware_preview_lite-script-CPq3q32P.bin"
+   "binary": "assets/firmware_preview_lite-CxFWBZBL.bin",
+   "script": "assets/firmware_preview_lite-script-Cehmmt8X.bin"
   }
  },
  "fonts": {
@@ -14,12 +14,12 @@
   "reterminale1001": "assets/fonts-reterminale1001-00yW897z.bin",
   "waveshare7": "assets/fonts-waveshare7-CtG93mBY.bin",
   "cyd": "assets/fonts-cyd-BMXLKmKk.bin",
-  "waveshare28": "assets/fonts-waveshare28-jysB_jpK.bin",
+  "waveshare28": "assets/fonts-waveshare28-CJ0IBXQg.bin",
   "freenovefnk0104s": "assets/fonts-freenovefnk0104s-DccZM7le.bin",
   "hosyond40": "assets/fonts-hosyond40-B6xxubEx.bin",
   "jc8012p4a1v3": "assets/fonts-jc8012p4a1v3-CJ0UlVlW.bin",
   "jc3248w535": "assets/fonts-jc3248w535-CGKIywjp.bin",
-  "esp32s3box3": "assets/fonts-esp32s3box3-DGmzt-FN.bin",
+  "esp32s3box3": "assets/fonts-esp32s3box3-BKOuVe3B.bin",
   "guition": "assets/fonts-guition-DUPJMI-V.bin",
   "jc1060p470v2": "assets/fonts-jc1060p470v2-DrR3DtFn.bin",
   "waveshare7b": "assets/fonts-waveshare7b-D9Uwrd2L.bin",
